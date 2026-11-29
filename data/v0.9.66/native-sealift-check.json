@@ -1,0 +1,518 @@
+{
+  "version": "v0.9.66",
+  "game": "1.05.02",
+  "editions": [
+    {
+      "edition": "standard",
+      "method": "Normal Pick Scenario, human orders, native turns 1-3; no date jump, unit relocation, MP edit or added ships; native executable and tested truck/sea entry bytes.",
+      "orders": [
+        {
+          "unit": 3388,
+          "unit_name": "135th",
+          "from_hex": [
+            122,
+            250
+          ],
+          "to_hex": [
+            126,
+            242
+          ],
+          "debited_account": 1,
+          "ships_used": 1,
+          "unloaded": true,
+          "other_fleet_balances_unchanged": true,
+          "evidence_sha256": {
+            "AK-axis-before": "0933e438f3b717014eec55ab2096ab170e0974740fb4a5a008e0e4a97a448aed",
+            "AK-axis-med-unloaded": "caa5c8abc3542843a8ef4620081d1fdc6bb1c946a945352fd6bdfd634f8c142e"
+          }
+        },
+        {
+          "unit": 3332,
+          "unit_name": "2/156th Reserve",
+          "from_hex": [
+            90,
+            182
+          ],
+          "to_hex": [
+            88,
+            183
+          ],
+          "debited_account": 1,
+          "ships_used": 2,
+          "unloaded": true,
+          "other_fleet_balances_unchanged": true,
+          "evidence_sha256": {
+            "AK-axis-med-unloaded": "caa5c8abc3542843a8ef4620081d1fdc6bb1c946a945352fd6bdfd634f8c142e",
+            "AK-axis-channel-unloaded": "0ac6a14a314fa797349131cf159cda672f61f6116830cd87cbc59029334ad185"
+          }
+        }
+      ],
+      "troop_return": {
+        "used": 3,
+        "returned_to_german_pool": 2,
+        "native_losses": 1,
+        "pending_after": 0,
+        "allied_balance_unchanged": true
+      },
+      "cargo_conservation": {
+        "before_ready_plus_used": 99,
+        "after_ready_plus_used": 97,
+        "native_losses": 2
+      },
+      "saves": [
+        {
+          "file": "sovietPreLogistics2.sav",
+          "sha256": "d2b262e30e82b7a452510ad4f68a81eca4038ea07f31ff9b77764a1b37166e79",
+          "ships": {
+            "1": [
+              22,
+              32
+            ],
+            "4": [
+              15,
+              42
+            ],
+            "12": [
+              0,
+              0
+            ],
+            "33": [
+              628,
+              1736
+            ],
+            "34": [
+              26,
+              95
+            ],
+            "35": [
+              5,
+              20
+            ],
+            "36": [
+              5,
+              0
+            ]
+          },
+          "pending": {
+            "1": [
+              3,
+              67
+            ],
+            "4": [
+              0,
+              9
+            ],
+            "12": [
+              0,
+              5
+            ],
+            "33": [
+              0,
+              342
+            ],
+            "34": [
+              0,
+              6
+            ],
+            "35": [
+              0,
+              0
+            ],
+            "36": [
+              0,
+              20
+            ]
+          },
+          "cumulative_ship_losses": {
+            "1": [
+              0,
+              2
+            ],
+            "2": [
+              0,
+              33
+            ]
+          },
+          "held": {},
+          "holders": []
+        },
+        {
+          "file": "Save turn 003 7-17-1943 Ax.sav",
+          "sha256": "86949ec99a4ddc74c16d6cca408be9f5d330aa04cfd60c67f4a34c9d54bd0bf7",
+          "ships": {
+            "1": [
+              24,
+              18
+            ],
+            "4": [
+              15,
+              51
+            ],
+            "12": [
+              0,
+              0
+            ],
+            "33": [
+              628,
+              1736
+            ],
+            "34": [
+              26,
+              95
+            ],
+            "35": [
+              5,
+              20
+            ],
+            "36": [
+              5,
+              0
+            ]
+          },
+          "pending": {
+            "1": [
+              0,
+              79
+            ],
+            "4": [
+              0,
+              0
+            ],
+            "12": [
+              0,
+              5
+            ],
+            "33": [
+              0,
+              342
+            ],
+            "34": [
+              0,
+              6
+            ],
+            "35": [
+              0,
+              0
+            ],
+            "36": [
+              0,
+              20
+            ]
+          },
+          "cumulative_ship_losses": {
+            "1": [
+              1,
+              4
+            ],
+            "2": [
+              0,
+              33
+            ]
+          },
+          "held": {},
+          "holders": []
+        }
+      ],
+      "native_logs": [
+        {
+          "file": "EventLog(Turn 002 7-10-1943 Ax).txt",
+          "sha256": "c3d3e6695650aa0f173d676e2be5143d748657c896dd26cc786ca761e3e0a57e",
+          "western_sea_freight": [
+            "Bremen ships 8000 freight to Naples !!!!!",
+            "Bremen ships 4000 freight to Antwerp !!!!!",
+            "Bremen ships 7145 freight to Marseille !!!!!",
+            "Bremen ships 4000 freight to Naples !!!!!",
+            "Bremen ships 2000 freight to Antwerp !!!!!"
+          ],
+          "fleet_report": [
+            "Baltic:   Cargo Ships Unused     32",
+            "Baltic:   Cargo Ships Used       67",
+            "Black:    Cargo Ships Unused     42",
+            "Black:    Cargo Ships Used       9"
+          ]
+        },
+        {
+          "file": "EventLog(Turn 003 7-17-1943 Ax).txt",
+          "sha256": "b524dcbd46dc8f1f28b9249019a6c1660ef96376d6d59d172c6b38536105d163",
+          "western_sea_freight": [
+            "Bremen ships 4883 freight to Naples !!!!!",
+            "Bremen ships 4000 freight to Naples !!!!!"
+          ],
+          "fleet_report": [
+            "Baltic:   Cargo Ships Unused     18",
+            "Baltic:   Cargo Ships Used       79",
+            "Black:    Cargo Ships Unused     51",
+            "Black:    Cargo Ships Used       0"
+          ]
+        }
+      ]
+    },
+    {
+      "edition": "Allied Symbols",
+      "method": "Normal Pick Scenario, human orders, native turns 1-3; no date jump, unit relocation, MP edit or added ships; native executable and tested truck/sea entry bytes.",
+      "orders": [
+        {
+          "unit": 3388,
+          "unit_name": "135th",
+          "from_hex": [
+            122,
+            250
+          ],
+          "to_hex": [
+            126,
+            242
+          ],
+          "debited_account": 1,
+          "ships_used": 1,
+          "unloaded": true,
+          "other_fleet_balances_unchanged": true,
+          "evidence_sha256": {
+            "AKAS-axis-before": "84bf3f3643bd12d919ab7c1b5880fd9e0c142e7454fe0e115eda43f70e48c420",
+            "AKAS-axis-med-unloaded": "c1dba6200b5e9ad7515d7a839475b9fba7b76ec5ba6093cebd525f9a44e3f664"
+          }
+        },
+        {
+          "unit": 3332,
+          "unit_name": "2/156th Reserve",
+          "from_hex": [
+            90,
+            182
+          ],
+          "to_hex": [
+            88,
+            183
+          ],
+          "debited_account": 1,
+          "ships_used": 2,
+          "unloaded": true,
+          "other_fleet_balances_unchanged": true,
+          "evidence_sha256": {
+            "AKAS-axis-med-unloaded": "c1dba6200b5e9ad7515d7a839475b9fba7b76ec5ba6093cebd525f9a44e3f664",
+            "AKAS-axis-channel-unloaded": "513d9ce1d94fb3199afe3f6505e4ee7f4940a473f3e098c4b2299289021a6210"
+          }
+        }
+      ],
+      "troop_return": {
+        "used": 3,
+        "returned_to_german_pool": 2,
+        "native_losses": 1,
+        "pending_after": 0,
+        "allied_balance_unchanged": true
+      },
+      "cargo_conservation": {
+        "before_ready_plus_used": 99,
+        "after_ready_plus_used": 96,
+        "native_losses": 3
+      },
+      "saves": [
+        {
+          "file": "sovietPreLogistics2.sav",
+          "sha256": "81a89a9a810bbef6ec0b738464c7dbd2b71233fc7914f399032743ed3f0aacc1",
+          "ships": {
+            "1": [
+              22,
+              32
+            ],
+            "4": [
+              15,
+              46
+            ],
+            "12": [
+              0,
+              0
+            ],
+            "33": [
+              628,
+              1722
+            ],
+            "34": [
+              26,
+              95
+            ],
+            "35": [
+              5,
+              20
+            ],
+            "36": [
+              5,
+              0
+            ]
+          },
+          "pending": {
+            "1": [
+              3,
+              67
+            ],
+            "4": [
+              0,
+              5
+            ],
+            "12": [
+              0,
+              7
+            ],
+            "33": [
+              0,
+              362
+            ],
+            "34": [
+              0,
+              6
+            ],
+            "35": [
+              0,
+              0
+            ],
+            "36": [
+              0,
+              20
+            ]
+          },
+          "cumulative_ship_losses": {
+            "1": [
+              0,
+              2
+            ],
+            "2": [
+              0,
+              24
+            ]
+          },
+          "held": {},
+          "holders": []
+        },
+        {
+          "file": "Save turn 003 7-17-1943 Ax.sav",
+          "sha256": "9af1a377c066b5c9f02c5993c2f7c3f939ffe10ab5172123f73a7641d08be0cb",
+          "ships": {
+            "1": [
+              24,
+              16
+            ],
+            "4": [
+              15,
+              51
+            ],
+            "12": [
+              0,
+              0
+            ],
+            "33": [
+              628,
+              1722
+            ],
+            "34": [
+              26,
+              95
+            ],
+            "35": [
+              5,
+              20
+            ],
+            "36": [
+              5,
+              0
+            ]
+          },
+          "pending": {
+            "1": [
+              0,
+              80
+            ],
+            "4": [
+              0,
+              0
+            ],
+            "12": [
+              0,
+              7
+            ],
+            "33": [
+              0,
+              362
+            ],
+            "34": [
+              0,
+              6
+            ],
+            "35": [
+              0,
+              0
+            ],
+            "36": [
+              0,
+              20
+            ]
+          },
+          "cumulative_ship_losses": {
+            "1": [
+              1,
+              5
+            ],
+            "2": [
+              0,
+              24
+            ]
+          },
+          "held": {},
+          "holders": []
+        }
+      ],
+      "native_logs": [
+        {
+          "file": "EventLog(Turn 002 7-10-1943 Ax).txt",
+          "sha256": "a5694b822c978e7ab66ce7a19e69903b9d97f0614b4cd05c9b09c66d73d6078c",
+          "western_sea_freight": [
+            "Bremen ships 8000 freight to Naples !!!!!",
+            "Bremen ships 4000 freight to Antwerp !!!!!",
+            "Bremen ships 7145 freight to Marseille !!!!!",
+            "Bremen ships 4000 freight to Naples !!!!!",
+            "Bremen ships 2000 freight to Antwerp !!!!!"
+          ],
+          "fleet_report": [
+            "Baltic:   Cargo Ships Unused     32",
+            "Baltic:   Cargo Ships Used       67",
+            "Black:    Cargo Ships Unused     46",
+            "Black:    Cargo Ships Used       5"
+          ]
+        },
+        {
+          "file": "EventLog(Turn 003 7-17-1943 Ax).txt",
+          "sha256": "0ce34320c94593b8b3285c37796022e41b108156aa76baf846327131acf074d9",
+          "western_sea_freight": [
+            "Bremen ships 4858 freight to Naples !!!!!",
+            "Bremen ships 4000 freight to Naples !!!!!"
+          ],
+          "fleet_report": [
+            "Baltic:   Cargo Ships Unused     16",
+            "Baltic:   Cargo Ships Used       80",
+            "Black:    Cargo Ships Unused     51",
+            "Black:    Cargo Ships Used       0"
+          ]
+        }
+      ]
+    }
+  ],
+  "allied_regression": {
+    "unit": 11583,
+    "route": "Oran to nearby sea and back, unloaded",
+    "account": 33,
+    "opening": 620,
+    "used": 12,
+    "after_return": 628,
+    "existing_Western_HQ_ships_released": 8,
+    "native_troop_losses": 0
+  },
+  "native_freight_log_marker": {
+    "marker": "!!!!!",
+    "meaning": "Sea freight: marker flag set immediately after native cargo ship debit call at RVA 0x187673; log chooses this message at RVA 0x190e65."
+  },
+  "full_campaign_verified": false,
+  "winter_playthrough_verified": false,
+  "limitations": [
+    "Western seas and Baltic share each side's Baltic ship account and cached sea grouping. Axis and Allied accounts remain separate.",
+    "Black Sea, Azov and Caspian pools are not merged.",
+    "New campaigns only. Existing saves are not migrated.",
+    "The experimental nationality/truck/HQ patches are not included."
+  ]
+}
