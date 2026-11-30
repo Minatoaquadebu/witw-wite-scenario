@@ -176,10 +176,10 @@ bb156b5542c35ccf70330accc536a8bd46bb922cd1e4155d6c9b1b54f56e25c2  Patch-v0.9.67/
 180ddbbc9b19722e4ff03f9f8932c3c78beebc1a69aa2bed802e59732a56a8ee  Patch-v0.9.67/Optional/Allied-Symbols/Dat/Art/Units/NN_Counter9x9.tga
 ab550d3f6ec6863e28ed29a066573128aaefd28b2c04bcd4cb9bb669aaf15195  Patch-v0.9.67/Optional/Allied-Symbols/Dat/Scen/000 WITW+WITE v0.9.67 Patch AS.scn
 643dcb71f1bbd7aed59067588e2c41d366333a934491a4b78b018ec547c73139  Patch-v0.9.67/Optional/Allied-Symbols/Dat/Scen/000 WITW+WITE v0.9.67 Patch AS.txt
-b6122a43f1a8f46ea0ac19984c48e4f4ca0d3d0104ef209fa6cbebb90834e584  Patch-v0.9.67/README.md
-a42d851858ac8ba3991e74d00d8321535e642c5132573f7bbdacae1b41989040  Patch-v0.9.67/SHA256SUMS.txt
+a9197bdb9540f53cc18b54618b533602b440d4cbe819d9a1712183c21c15aeac  Patch-v0.9.67/README.md
+814200b888a864eb3a7cd4cd58aac6808420d585270232cd4877c651d6ae501b  Patch-v0.9.67/SHA256SUMS.txt
 4d7c27098fd67bc74a816f492217d16b21357feb76376a482a9645c383fd7b2a  Patch-v0.9.67/Start-WITW-WITE-Patch.cmd
-0b151e22cdf8d2b938b80f36ce1cac846af5892691185cf08b9144a71af13a73  README.md
+93f2ec7f6ab7dac7d2ce8ce187f8f99cefed74baf2225c76b9cb9c337bb9b5dc  README.md
 07e4a04c64f0d0e30993b74ad0e99807db1ff7897257c0de7596e8aec4c2c5fe  data/airborne-formations.json
 6089f79f591fbc93d53acdf98728d70ae52395a1e82c119bbe03674da46b6452  data/arrival-air-groups.json
 c9d3fe3986ab6101cfbcf034055d37c238baa544cc57700e65bac7d99ea2e229  data/axis-reserve-releases.json
