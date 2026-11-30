@@ -1,0 +1,27 @@
+{
+  "accepted": true,
+  "source_sha": "3926a1d8628357a3223e2b6d60b341e336c10124762dd77714e9ab456c44c291",
+  "native_sha": "e47cec63e982ba15f61feba7cb6d2eb101b1c1a5fd859c67e0dd0f4d9d508ab2",
+  "settled_sha": "e0e8beb8df49f3c47be30b4d3d5ae96cc2e3f60a0cb892e4a7ba09dbde750a1f",
+  "queues": 68,
+  "carried_vehicles": 1714,
+  "repaired": 3226,
+  "pending": 9680,
+  "national_repaired": {
+    "12": 164,
+    "15": 1663
+  },
+  "mixed_depot": [
+    {
+      "city": 1759,
+      "owner": 0,
+      "name": "Bologoe",
+      "opening": 18,
+      "damaged": 124,
+      "admitted": 118,
+      "repaired": 34,
+      "pending": 102,
+      "destination": "depot"
+    }
+  ]
+}

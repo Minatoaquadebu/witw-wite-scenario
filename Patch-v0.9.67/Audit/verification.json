@@ -1,0 +1,51 @@
+{
+  "version": "v0.9.67",
+  "baseline": "v0.9.65 43F, plus accepted Western/Med sea cache fix",
+  "game_exe_sha256": "b1a81ff9e195c15518d867dcec48c8c07b319af294966640b174b9569e00ba61",
+  "scope_emulation_cases": 1800,
+  "native_conditional_runtime_entries": 44,
+  "quota_sites": 5,
+  "real_game_weeks": [
+    2,
+    3
+  ],
+  "other_campaign": "000 00 Plain sea AK, actual native menu load with old controller suspended",
+  "same_save_reload_old_epoch_bypassed": true,
+  "matched_fields_per_load": 409600,
+  "latest_full_week_runtime_hashes": {
+    "scenario_scope.py": "17564ed65d655e9d05531a848fd91af5358aa9b9cffac3ece9ecbf8c606201be",
+    "campaign_config.py": "f7cdbfa13f8fb4cae50388a61e1eb147a3cbf1444d80d1229a66a9444169616e",
+    "game_target.py": "4942d0103b5d0e2d7cf5f4c6fef8ec5874bc6d1cdc023238ac5980d8959d156c",
+    "shadow_runtime.py": "baa0bd32581b4b5c096cae19a878827a169903af893db00138bb21e5fe6b5029",
+    "shadow_city_accounts.py": "1e32ac8f493445d0deaca512ec350ef112672e7e92365ef474a137fff2357448",
+    "shadow_depot_guard.py": "884636455f5b6da8bec6ee94a1942be73668910ea5eaa989b18c81f457fbac8e",
+    "shadow_repair_settlement.py": "6331d693bfc8cd12ff789695b07299f7352c816daea1a967bffbe737227f94c3",
+    "donor_runtime.py": "64741c2491587282e1f4d02f180a8f97da351825ee766c529010bc531dc6abae",
+    "base_national_hq.py": "71aa7cd12f93a81971f26d89612148269acd4671ee1406681e1f2028a7bf8780",
+    "owned_factory.py": "432213d903307226f2c46f9a64e3d41279cc9d17a5d55258fae0001d8c4257af",
+    "owned_lendlease.py": "5353e83c9a263963e82d430b50f36594ea5db66503330d9714adc7890d9844d9",
+    "unit_ready_returns.py": "4c71d3da1f4a66b024b0c53642f6ec35ccc5e820039dbc6518235a3953446367",
+    "reserve_fleet.py": "50fdf79c7cdfb11bb7535f75441ba1efbd5a1140decb6c5f478cd79888fc96ce",
+    "reserve_fleet_core.c": "9d78f9811aef5834c33f11aea4b6e87b036e239eb80a340b4bbbc3c4eaa2ba3e",
+    "reserve_fleet_core.obj": "7ad6f78fd30fe35348a6d83246b77c96ffc8ba10d296ecbc1af2d895188fcb93",
+    "service_fleet.py": "baa016929b5bb9946a2c59ecd70e3a5dcd461abff67fbb8cf4575b255b64d365",
+    "service_fleet_core.c": "3fbd2f819064b107e5354b11f0105d92e7c809f888bee701ff20dae64f3426bd",
+    "service_fleet_core.obj": "bbce8be8a2d54b9fc65f511c17fb5dd4d9f04609de6602528e3f6edda93c8071",
+    "service_repair_settlement.py": "0f145f6843b35891fc441a7fd8af7fcb43d392e9d1a4d07464173d159c2e106e",
+    "verify_shadow_source.py": "f445763f8a05b37886184b83daa32b484b0193f558ee9d1d81163dfb6e6240d8",
+    "service_priority.py": "a680200dbdf4edeacbf4360e7b5ba0a8779c263487dccbd05165f95041cfa902",
+    "service_priority_core.c": "be13aabc56062af08d59eb8199668e5734a9db7efed1e7daf36a61615c749e4e",
+    "service_priority_core.obj": "0dc9fb0bbc17fe0f2993472f12faff678fa82bf0d1b671f806697be20a9c08c2",
+    "save_ledger_snapshot.py": "3c3c685ec6eca08dc9cfc746a88f47cc92aa5743af55741febfc84d343a23171",
+    "save_completion_probe.py": "9c026967f4aab4db581c7dc39e4ad391972723ccb30a57d254ed93054a4094ce",
+    "pair_captured_checkpoint.py": "1d3ef01b250f97e7697612f06bc122b6e6ca80cd2c631d2cc02b53a99f5bf606",
+    "depot_bombing_types.py": "1aff0b4ce35f49ccc66cf2a5b9971ffa4dbbb5fc74d68dfb5c2b6dfec6baff19"
+  },
+  "symbols": "No new AS live test, per user instruction; static title/identity validation only",
+  "limits": [
+    "Ship pool shared within Allies",
+    "Central fuel, supplies/ammunition, training fuel and raw industrial resources remain shared",
+    "Unassigned legacy trucks remain common",
+    "No full-campaign or western AI acceptance"
+  ]
+}

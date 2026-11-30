@@ -1,0 +1,1 @@
+v0.9.67 scenario-scoped nationality, HQ +1 and donor truck accounting. Requires Runtime/Start.cmd; see README. Based on 43F v0.9.65.

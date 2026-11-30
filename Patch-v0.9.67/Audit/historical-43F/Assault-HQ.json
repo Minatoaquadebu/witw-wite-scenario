@@ -1,0 +1,190 @@
+{
+  "game": "WiTE2 1.05.02",
+  "scenario": "v0.9.65-43F",
+  "base_package_sha256": "bfd3bb48a4a78a6b573d50409252ba13af7c5a802ff2f0480b92746234f37002",
+  "years": [
+    1941,
+    1942,
+    1943,
+    1944,
+    1945
+  ],
+  "allied_before": [
+    2,
+    2,
+    3,
+    4,
+    4
+  ],
+  "allied_after": [
+    2,
+    2,
+    4,
+    5,
+    5
+  ],
+  "axis_before_and_after": [
+    4,
+    3,
+    3,
+    2,
+    2
+  ],
+  "normal_week_1943": {
+    "fixture": {
+      "file": "Three occupied.sav",
+      "sha256": "93b63afc0fe08c499f10cbf74975898ea88446bf598fc06b4ac43eb838f791f1",
+      "soviet_and_western": [
+        4618,
+        4000,
+        4012,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "axis": [
+        30,
+        39,
+        37,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "first_save": {
+      "file": "sovietPreLogistics3.sav",
+      "sha256": "37f0e9e02b881805f21a66e4f84b7c276b9db951c3eb3f1246f726054a866fab",
+      "soviet_and_western": [
+        4618,
+        4000,
+        4012,
+        3983,
+        0,
+        0,
+        0,
+        0
+      ],
+      "axis": [
+        30,
+        39,
+        37,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "next_axis": {
+      "file": "Save turn 004 7-24-1943 Ax.sav",
+      "sha256": "a8365148417cf197453cd1a2f8dc940875a380fd28ca79a59594e84f09c2d8fc",
+      "soviet_and_western": [
+        4618,
+        4000,
+        4012,
+        3983,
+        0,
+        0,
+        0,
+        0
+      ],
+      "axis": [
+        30,
+        39,
+        37,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "next_allied": {
+      "file": "Save turn 004 7-24-1943 So.sav",
+      "sha256": "34c380262db5471c130b780cfd85549b9e4ba45c89d33d68b0c2bc7392c0d1dc",
+      "soviet_and_western": [
+        4618,
+        4000,
+        4012,
+        3983,
+        0,
+        0,
+        0,
+        0
+      ],
+      "axis": [
+        30,
+        39,
+        37,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "in_game_order": {
+    "year": 1943,
+    "front": "Southwestern Front",
+    "AP": [
+      82,
+      62
+    ],
+    "filled": 4
+  },
+  "date_shifted": [
+    {
+      "year": 1944,
+      "month": 7,
+      "front": "Kalinin Front",
+      "AP": [
+        62,
+        42
+      ],
+      "filled": 5
+    },
+    {
+      "year": 1945,
+      "month": 3,
+      "front": "Kalinin Front",
+      "AP": [
+        62,
+        42
+      ],
+      "filled": 5,
+      "no_early_end_on_fixture_only": true
+    }
+  ],
+  "formal_files": [
+    {
+      "path": "C:\\steam\\steamapps\\common\\Gary Grigsby's War in the East 2\\WarInTheEast2.exe",
+      "sha256": "b1a81ff9e195c15518d867dcec48c8c07b319af294966640b174b9569e00ba61",
+      "matches_baseline": true
+    },
+    {
+      "path": "C:\\steam\\steamapps\\common\\Gary Grigsby's War in the East 2\\Dat\\Scen\\WITW+WITE v0.9.65.scn",
+      "sha256": "4c83b9a80e552fdb08ae88c2d08d8131ffa339a999f144ec1362f9e1e5645e49",
+      "matches_baseline": true
+    },
+    {
+      "path": "C:\\steam\\steamapps\\common\\Gary Grigsby's War in the East 2\\Dat\\Scen\\WITW+WITE v0.9.65 Allied Symbols.scn",
+      "sha256": "7189db3a06087e1bc5262a000fc503b92da6354b9771b037317f0711d21d0e7a",
+      "matches_baseline": true
+    }
+  ],
+  "local_screenshots": {
+    "01-original-three.jpg": "cd02885c7f4d40caa7a57a64e6d6212b0d2a569f5ad4dfeecf8bcdfff922dd1b",
+    "02-southwestern-original.jpg": "edf921e22287e5fe1a388b2cdfea461c2ccec81596e9398bd2091af3b8c1c8f1",
+    "03-offer-fourth.jpg": "8a8dcfc6b57238b6069c2a844dc80a29cd535d4bdc6091a8de09bf7f0a11a2fe",
+    "04-four-in-oob.jpg": "ef4fc26d73b2ea7bd86c089fe1240fc1a0c04b2e1e286587ab9790c7b021109f",
+    "05-next-allied-turn-four.jpg": "358063e192d1304e39c35cdabd8eabe3d6f574251300a074657f3f945982a3a8",
+    "06-1944-five-available.jpg": "c76b85840fb7868e30a01f8dc74063285bab0915c7eaa8ffdf7d7ebd323f551b",
+    "07-1944-five-used.jpg": "d2a65d848603bbe678a31cd377928b9f6b9dc1d8a7ea63756400c4df7390609f",
+    "08-1945-five-used.jpg": "dcf995064191d3a69f069ef190c83a198504ac1ea74b37151f7bd5e674c25815"
+  }
+}

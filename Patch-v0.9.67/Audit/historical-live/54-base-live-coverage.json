@@ -1,0 +1,430 @@
+{
+  "accepted": true,
+  "unique_bases": 54,
+  "early_confirmed": 49,
+  "follow_up": [
+    {
+      "unit": 13238,
+      "name": "Skeabrae",
+      "nation_before": 13,
+      "nation_after": 13,
+      "port": 3112,
+      "port_name": "Kirkwall",
+      "type": 2,
+      "priority": 4,
+      "legacy_field_317": 0,
+      "freight_opening": 0,
+      "freight_closing": 49797,
+      "city_fields": {
+        "240": 0,
+        "244": 0,
+        "248": 0,
+        "252": 65538,
+        "256": 0,
+        "260": 0,
+        "264": 0,
+        "268": 0,
+        "272": 0,
+        "276": 0,
+        "280": 1,
+        "284": 150,
+        "288": 0,
+        "292": 150,
+        "296": 0,
+        "300": 49797,
+        "304": 0,
+        "308": 0,
+        "312": 0
+      },
+      "held": 10,
+      "requirement": 96,
+      "supplier": 3112,
+      "deliveries": [
+        [
+          3112,
+          10
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "central": 0,
+      "supplies": 58000,
+      "ammo": 583000,
+      "fuel": 2011500,
+      "west_bin": [
+        10,
+        0
+      ],
+      "sov_bin": [
+        0,
+        0
+      ]
+    },
+    {
+      "unit": 13897,
+      "name": "Benghazi",
+      "nation_before": 13,
+      "nation_after": 13,
+      "port": 5078,
+      "port_name": "Benghazi",
+      "type": 2,
+      "priority": 4,
+      "legacy_field_317": 0,
+      "freight_opening": 0,
+      "freight_closing": 77272,
+      "city_fields": {
+        "240": 0,
+        "244": 0,
+        "248": 0,
+        "252": 131331,
+        "256": 0,
+        "260": 0,
+        "264": 0,
+        "268": 0,
+        "272": 25600,
+        "276": 0,
+        "280": 1,
+        "284": 250,
+        "288": 0,
+        "292": 250,
+        "296": 0,
+        "300": 77272,
+        "304": 0,
+        "308": 0,
+        "312": 0
+      },
+      "held": 10,
+      "requirement": 85,
+      "supplier": 5078,
+      "deliveries": [
+        [
+          5078,
+          10
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "central": 0,
+      "supplies": 32000,
+      "ammo": 110000,
+      "fuel": 100000,
+      "west_bin": [
+        10,
+        0
+      ],
+      "sov_bin": [
+        0,
+        0
+      ]
+    },
+    {
+      "unit": 13269,
+      "name": "Wick",
+      "nation_before": 15,
+      "nation_after": 15,
+      "port": 3109,
+      "port_name": "Wick",
+      "type": 2,
+      "priority": 4,
+      "legacy_field_317": 0,
+      "freight_opening": 0,
+      "freight_closing": 81936,
+      "city_fields": {
+        "240": 0,
+        "244": 0,
+        "248": 0,
+        "252": 66050,
+        "256": 0,
+        "260": 0,
+        "264": 0,
+        "268": 0,
+        "272": 0,
+        "276": 0,
+        "280": 1,
+        "284": 250,
+        "288": 80,
+        "292": 250,
+        "296": 0,
+        "300": 81936,
+        "304": 0,
+        "308": 288,
+        "312": 80000
+      },
+      "held": 10,
+      "requirement": 118,
+      "supplier": 3109,
+      "deliveries": [
+        [
+          3109,
+          10
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "central": 0,
+      "supplies": 56000,
+      "ammo": 48000,
+      "fuel": 52000,
+      "west_bin": [
+        10,
+        0
+      ],
+      "sov_bin": [
+        0,
+        0
+      ]
+    },
+    {
+      "unit": 13103,
+      "name": "Bowmore",
+      "nation_before": 15,
+      "nation_after": 15,
+      "port": 3142,
+      "port_name": "Bowmore",
+      "type": 2,
+      "priority": 4,
+      "legacy_field_317": 0,
+      "freight_opening": 0,
+      "freight_closing": 28188,
+      "city_fields": {
+        "240": 0,
+        "244": 0,
+        "248": 0,
+        "252": 1,
+        "256": 0,
+        "260": 0,
+        "264": 0,
+        "268": 0,
+        "272": 0,
+        "276": 0,
+        "280": 1,
+        "284": 50,
+        "288": 0,
+        "292": 50,
+        "296": 0,
+        "300": 28188,
+        "304": 0,
+        "308": 0,
+        "312": 0
+      },
+      "held": 10,
+      "requirement": 104,
+      "supplier": 3142,
+      "deliveries": [
+        [
+          3142,
+          10
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "central": 0,
+      "supplies": 34000,
+      "ammo": 15000,
+      "fuel": 49000,
+      "west_bin": [
+        10,
+        0
+      ],
+      "sov_bin": [
+        0,
+        0
+      ]
+    },
+    {
+      "unit": 13094,
+      "name": "Benbecula",
+      "nation_before": 15,
+      "nation_after": 15,
+      "port": 3115,
+      "port_name": "Stornoway",
+      "type": 2,
+      "priority": 4,
+      "legacy_field_317": 0,
+      "freight_opening": 0,
+      "freight_closing": 57758,
+      "city_fields": {
+        "240": 0,
+        "244": 0,
+        "248": 0,
+        "252": 65538,
+        "256": 0,
+        "260": 0,
+        "264": 0,
+        "268": 0,
+        "272": 0,
+        "276": 0,
+        "280": 1,
+        "284": 150,
+        "288": 0,
+        "292": 150,
+        "296": 0,
+        "300": 57758,
+        "304": 0,
+        "308": 0,
+        "312": 0
+      },
+      "held": 10,
+      "requirement": 104,
+      "supplier": 3115,
+      "deliveries": [
+        [
+          3115,
+          10
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "central": 0,
+      "supplies": 32000,
+      "ammo": 15500,
+      "fuel": 105000,
+      "west_bin": [
+        10,
+        0
+      ],
+      "sov_bin": [
+        0,
+        0
+      ]
+    }
+  ],
+  "later_hq": [
+    {
+      "unit": 13094,
+      "name": "Benbecula",
+      "before_nation": 15,
+      "nation": 15,
+      "hq": 11433,
+      "hq_nation": 15,
+      "hq_side": 2,
+      "before_hq": 11433,
+      "before_hq_nation": 15,
+      "marker": 21,
+      "held": 10
+    },
+    {
+      "unit": 13103,
+      "name": "Bowmore",
+      "before_nation": 15,
+      "nation": 15,
+      "hq": 11433,
+      "hq_nation": 15,
+      "hq_side": 2,
+      "before_hq": 11433,
+      "before_hq_nation": 15,
+      "marker": 21,
+      "held": 10
+    },
+    {
+      "unit": 13238,
+      "name": "Skeabrae",
+      "before_nation": 13,
+      "nation": 13,
+      "hq": 11452,
+      "hq_nation": 13,
+      "hq_side": 2,
+      "before_hq": 11452,
+      "before_hq_nation": 13,
+      "marker": 21,
+      "held": 0
+    },
+    {
+      "unit": 13269,
+      "name": "Wick",
+      "before_nation": 15,
+      "nation": 15,
+      "hq": 11433,
+      "hq_nation": 15,
+      "hq_side": 2,
+      "before_hq": 11433,
+      "before_hq_nation": 15,
+      "marker": 21,
+      "held": 10
+    },
+    {
+      "unit": 13897,
+      "name": "Benghazi",
+      "before_nation": 13,
+      "nation": 13,
+      "hq": 11457,
+      "hq_nation": 13,
+      "hq_side": 2,
+      "before_hq": 11457,
+      "before_hq_nation": 13,
+      "marker": 21,
+      "held": 10
+    }
+  ],
+  "scope": "Cumulative live branch evidence. Five cutoff bases were tested with corrected existing port priority, no added freight or ships. No claim that all 54 remain permanently supplied."
+}

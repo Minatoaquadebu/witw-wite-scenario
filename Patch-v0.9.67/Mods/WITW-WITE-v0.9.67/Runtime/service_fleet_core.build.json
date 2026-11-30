@@ -1,0 +1,9 @@
+{
+  "hashes": {
+    "service_fleet_core.c": "3fbd2f819064b107e5354b11f0105d92e7c809f888bee701ff20dae64f3426bd",
+    "service_fleet_core.obj": "bbce8be8a2d54b9fc65f511c17fb5dd4d9f04609de6602528e3f6edda93c8071"
+  },
+  "bytes": 4633,
+  "symbol": "_service_op",
+  "relocations": 0
+}

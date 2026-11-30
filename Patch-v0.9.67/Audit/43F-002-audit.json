@@ -1,0 +1,69 @@
+{
+  "source_sha": "5e6d950eda12475845bf7718b9773dc65ea9aa0c45894fa30d0c2978c8dc9133",
+  "output_sha": "c8bef2504399472a0da7d0ef6623d841faef62dbf4f965c5b520b55d31ce0264",
+  "accounts": {
+    "12": {
+      "opening": 3943,
+      "closing": 5149,
+      "produced": 3260,
+      "returned": 10974,
+      "repaired": 4094,
+      "direct": 1735,
+      "freight": 209,
+      "reserve_issue": 12273,
+      "reserve_return": 0,
+      "service_issue": 3200,
+      "service_return": 295,
+      "residual": 0
+    },
+    "15": {
+      "opening": 10000,
+      "closing": 58772,
+      "produced": 5420,
+      "returned": 76248,
+      "repaired": 2221,
+      "direct": 0,
+      "freight": 9529,
+      "reserve_issue": 0,
+      "reserve_return": 0,
+      "service_issue": 40291,
+      "service_return": 14703,
+      "residual": 0
+    }
+  },
+  "bases_checked": 239,
+  "bad_bases": [],
+  "marker_changes": [],
+  "axis_shadow_entries": [],
+  "native_fields": {
+    "324": {
+      "nonzero": 0,
+      "changed": 0
+    },
+    "328": {
+      "nonzero": 0,
+      "changed": 0
+    },
+    "340": {
+      "nonzero": 0,
+      "changed": 0
+    },
+    "344": {
+      "nonzero": 0,
+      "changed": 0
+    },
+    "356": {
+      "nonzero": 0,
+      "changed": 0
+    },
+    "360": {
+      "nonzero": 0,
+      "changed": 0
+    }
+  },
+  "runtime_consistent": true,
+  "reserve_errors": 0,
+  "service_errors": 0,
+  "bad_service_rows": [],
+  "scope": "Native field changes are observed, not asserted unchanged: game owns them; external ledger operand tests prove patch exclusion."
+}

@@ -1,0 +1,24 @@
+{
+  "accepted": true,
+  "warehouse": "Izmalkovo",
+  "native_order": true,
+  "controlled_relocated_existing_trucks": true,
+  "lost": [
+    11,
+    13,
+    4
+  ],
+  "returned": [
+    999,
+    887,
+    279
+  ],
+  "exact_conservation": true,
+  "existing_damaged_soviet": 189,
+  "triggered_after_owner_changed": true,
+  "axis_pool_delta": 0,
+  "files": [
+    "BC-006-capture-replay-pre-order.json",
+    "BC-006-capture-replay-occupied.json"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "accepted": true,
+  "real_ui_actions": 3,
+  "results": [
+    {
+      "nation": 12,
+      "unit": 9699,
+      "grant": 1301,
+      "central_debit": 1301,
+      "depot_debit": 0,
+      "foreign_and_common_unchanged": true
+    },
+    {
+      "nation": 13,
+      "unit": 11592,
+      "grant": 1467,
+      "central_debit": 0,
+      "depot_debit": 1467,
+      "foreign_and_common_unchanged": true
+    },
+    {
+      "nation": 15,
+      "unit": 11646,
+      "grant": 1578,
+      "central_debit": 1578,
+      "depot_debit": 0,
+      "foreign_and_common_unchanged": true
+    }
+  ]
+}

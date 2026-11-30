@@ -1,0 +1,8 @@
+{
+  "hashes": {
+    "service_priority_core.c": "be13aabc56062af08d59eb8199668e5734a9db7efed1e7daf36a61615c749e4e",
+    "service_priority_core.obj": "0dc9fb0bbc17fe0f2993472f12faff678fa82bf0d1b671f806697be20a9c08c2"
+  },
+  "bytes": 1201,
+  "relocations": 0
+}

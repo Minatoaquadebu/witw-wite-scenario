@@ -1,0 +1,18 @@
+{
+  "accepted": true,
+  "native_destroyed": 14,
+  "soviet": 6,
+  "western": 5,
+  "legacy_common": 3,
+  "native_sha": "5d8fd8aa0c4e167f8b3bc77f12cd84910aeac1ce2bd2be48a3e37930f12015f0",
+  "settled_sha": "f03728e5fd0727e14f2c2a47e561fe382ea66d0aa8fae519da4bffea5367c185",
+  "source_errors": 0,
+  "residuals": [
+    0,
+    0
+  ],
+  "strike_evidence_sha256": "780ca11b4c056516a7284fa8abb893b713b2523ef06702b08616f43b8f290a30",
+  "full_week_audit_verified": true,
+  "original_hooks_restored": true,
+  "carried_repair_vehicles": 26033
+}

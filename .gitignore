@@ -4,3 +4,6 @@ __pycache__/
 *.zip
 Thumbs.db
 .DS_Store
+
+**/Runtime/results/
+**/scenario-scope-*.json

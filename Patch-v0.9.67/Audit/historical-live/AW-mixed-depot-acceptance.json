@@ -1,0 +1,80 @@
+{
+  "accepted": true,
+  "controlled_input": "D:\\WiTE2-Lab\\Verification\\Truck43F\\results\\london\\AU-mixed-depot-input.json",
+  "city": 1759,
+  "turns": [
+    {
+      "case": "AU",
+      "turn": 4,
+      "save_sha": "81bff570ac11dface01a415520cc316b823464d4af2efb18db8a43e89be69cde",
+      "depot": [
+        {
+          "city": 1759,
+          "owner": 0,
+          "name": "Bologoe",
+          "opening": 98,
+          "damaged": 130,
+          "admitted": 123,
+          "repaired": 55,
+          "pending": 166
+        },
+        {
+          "city": 1759,
+          "owner": 12,
+          "name": "Bologoe",
+          "opening": 0,
+          "damaged": 228,
+          "admitted": 217,
+          "repaired": 54,
+          "pending": 163
+        }
+      ],
+      "national_returns": {
+        "12": 397,
+        "15": 1364
+      }
+    },
+    {
+      "case": "AW",
+      "turn": 5,
+      "save_sha": "0f848b75a2a67b5e2375ab8071e7eadbdb716a1e4b256881c30decf957e6c144",
+      "depot": [
+        {
+          "city": 1759,
+          "owner": 0,
+          "name": "Bologoe",
+          "opening": 166,
+          "damaged": 32,
+          "admitted": 30,
+          "repaired": 49,
+          "pending": 147
+        },
+        {
+          "city": 1759,
+          "owner": 12,
+          "name": "Bologoe",
+          "opening": 163,
+          "damaged": 59,
+          "admitted": 56,
+          "repaired": 55,
+          "pending": 164
+        },
+        {
+          "city": 1759,
+          "owner": 15,
+          "name": "Bologoe",
+          "opening": 0,
+          "damaged": 15,
+          "admitted": 14,
+          "repaired": 4,
+          "pending": 10
+        }
+      ],
+      "national_returns": {
+        "12": 767,
+        "15": 2108
+      }
+    }
+  ],
+  "scope": "Existing 800 Western cars transferred into an existing Soviet depot; normal two-week advancement, no added vehicles or date shifts"
+}

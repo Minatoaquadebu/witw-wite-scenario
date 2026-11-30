@@ -1,0 +1,1 @@
+Community scenario modification. Requires a separately licensed War in the East 2. No game executable is distributed. Capstone is bundled under its included BSD license: Mods/WITW-WITE-v0.9.67/Runtime/deps/capstone-5.0.9.dist-info/LICENSE.TXT.

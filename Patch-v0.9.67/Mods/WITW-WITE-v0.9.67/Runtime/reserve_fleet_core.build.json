@@ -1,0 +1,13 @@
+{
+  "compiler": "MSVC 14.44.35207 x86",
+  "options": [
+    "/O1",
+    "/GS-",
+    "/Zl",
+    "/Oi"
+  ],
+  "hashes": {
+    "reserve_fleet_core.c": "9d78f9811aef5834c33f11aea4b6e87b036e239eb80a340b4bbbc3c4eaa2ba3e",
+    "reserve_fleet_core.obj": "7ad6f78fd30fe35348a6d83246b77c96ffc8ba10d296ecbc1af2d895188fcb93"
+  }
+}

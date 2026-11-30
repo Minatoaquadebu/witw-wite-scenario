@@ -3,3 +3,6 @@
 *.zip binary
 **/Scen/*.txt -text
 data/v0.9.62/logs/**/*.txt -text
+
+# Preserve the exact byte-verified runtime and package manifests.
+Patch-v0.9.67/** -text -whitespace

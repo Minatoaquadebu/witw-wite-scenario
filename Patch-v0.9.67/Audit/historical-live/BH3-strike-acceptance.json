@@ -1,0 +1,30 @@
+{
+  "accepted": true,
+  "city": 1660,
+  "native_destroyed": 14,
+  "soviet": 6,
+  "western": 5,
+  "legacy_common": 3,
+  "in_use_and_repair_sources_unchanged": true,
+  "source_errors": 0,
+  "native_strikes": [
+    {
+      "city": 1660,
+      "damage": 6,
+      "vehicles": 1418,
+      "freight": 80900,
+      "target_type": 5,
+      "caller": 11433133
+    },
+    {
+      "city": 1660,
+      "damage": 24,
+      "vehicles": 1418,
+      "freight": 80900,
+      "target_type": 5,
+      "caller": 11433133
+    }
+  ],
+  "full_week_audit_required": true,
+  "scope": "Controlled mixed warehouse; existing vehicles transferred, native air action and native damage calculation. Central pools span other air activity; reconciled separately by weekly audit."
+}
