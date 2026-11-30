@@ -1,0 +1,109 @@
+{
+  "version": "v0.9.68",
+  "allied_percent": 250,
+  "unchanged_axis_percent": 100,
+  "opening_pool_unchanged": 2000,
+  "historical_basis": {
+    "us1944_eto_mto_combat_and_accident_crews": 9377,
+    "weekly": 180.32692307692307,
+    "source": "https://www.ibiblio.org/hyperwar/AAF/StatDigest/aafsd-2.html#t65",
+    "excluded": "Do not add gross arrivals, complete-unit reinforcement crews or retirements as extra combat losses"
+  },
+  "scenario_weights": {
+    "groups": {
+      "15": 206,
+      "23": 9,
+      "11": 11,
+      "19": 33,
+      "21": 11,
+      "8": 4,
+      "10": 2,
+      "17": 4,
+      "22": 6,
+      "9": 2,
+      "28": 5,
+      "13": 80
+    },
+    "opening_planes": {
+      "15": 3683,
+      "23": 162,
+      "11": 181,
+      "19": 589,
+      "21": 183,
+      "8": 63,
+      "10": 38,
+      "17": 49,
+      "22": 98,
+      "9": 32,
+      "28": 86,
+      "13": 3668
+    },
+    "assigned_pilots": {
+      "13": 4027,
+      "15": 3098,
+      "23": 140,
+      "11": 164,
+      "19": 478,
+      "22": 96,
+      "21": 154,
+      "8": 60,
+      "17": 50,
+      "28": 76,
+      "9": 32,
+      "10": 32
+    }
+  },
+  "proxy_model": {
+    "us_assigned": 4027,
+    "other_western_assigned": 4380,
+    "other_western_weekly_proxy": 196.13407575786516,
+    "assumption": "Equal replacement exposure per assigned game pilot, using US 1944 combat/accident crew losses as proxy; not an archival RAF loss series",
+    "original_soviet1944_q1_q3_nominal": 245,
+    "target_weekly": 621.4609988347883,
+    "selected_weekly": 612,
+    "relative_shortfall": 0.01522380141718822,
+    "rounding": "Conservative round setting 250%; no false precision beyond model uncertainty"
+  },
+  "native_observations": {
+    "title": "000 000 Pilot Calibration",
+    "pid": 53052,
+    "date": "1943-07-03",
+    "baseline_percent": 100,
+    "baseline_train": 225,
+    "selected_percent": 250,
+    "selected_train": 562,
+    "pool_before_after": [
+      2000,
+      2000
+    ],
+    "native_save_contains_250": true,
+    "turn_advanced": false
+  },
+  "limits": [
+    "Historical-informed game allocation, not exact historical receipts or training graduates",
+    "Fixed shared modifier cannot reserve the original Soviet share for Soviet units",
+    "1944 nominal value derives from unchanged 55 national air morale and the saturated native formula; not a date-jumped live test",
+    "No new full-week, campaign balance or AS live test",
+    "Private PSV edited separately; no PBEM handoff test"
+  ],
+  "scenarios": [
+    {
+      "file": "Dat/Scen/WITW+WITE v0.9.68.scn",
+      "sha256": "f43e5a9331b3153963b93e6e87911bde136504c52a969d7b86fe1663514f8aa1",
+      "source_sha256": "28af9935f43a0b6c487d62d25ee0eee769fc0ff3e6caadc664d215b0c818ae85",
+      "all_payload_identical_except_title_and_one_multiplier_byte": true,
+      "old_percent": 100,
+      "new_percent": 250,
+      "opening_trained_pool": 2000
+    },
+    {
+      "file": "Optional/Allied-Symbols/Dat/Scen/WITW+WITE v0.9.68 Allied Symbols.scn",
+      "sha256": "9c47f9d69c2ec65b59beb0d3ea4ab3553e082a1ec46fdb989c25dfbdb002c5f1",
+      "source_sha256": "91d5c9449be166bd082cae905e6bd97ff749f101778f3757d8b9d9f7cdc3875a",
+      "all_payload_identical_except_title_and_one_multiplier_byte": true,
+      "old_percent": 100,
+      "new_percent": 250,
+      "opening_trained_pool": 2000
+    }
+  ]
+}

@@ -1,9 +1,12 @@
-v0.9.66 SEA TRANSPORT FIX: German naval movement and automatic sea freight now work in Western Europe and the Mediterranean. Western seas use each side's Baltic ship pool; Axis and Allied fleets remain separate. Allied opening stocks are consolidated to 620 troop ships and 2,100 cargo ships. No extra ships are added. No EXE patch. Start a new campaign.
+v0.9.68 PILOT REPLACEMENT CALIBRATION: Allied shared trained-pilot replacement multiplier is 250% (was 100%). Soviet and Western air units share this pool. Opening trained pool remains 2,000. Historical loss / scenario force-size estimate, not exact historical deliveries. No EXE patch. New campaigns only.
 
-WITW+WITE v0.9.66 Allied Symbols
+v0.9.68 SEA TRANSPORT FIX: German naval movement and automatic sea freight now work in Western Europe and the Mediterranean. Western seas use each side's Baltic ship pool; Axis and Allied fleets remain separate. Allied opening stocks are consolidated to 620 troop ships and 2,100 cargo ships. No extra ships are added. No EXE patch. Start a new campaign.
+
+WITW+WITE v0.9.68
 
 July 1943 to July 1945. Eastern and Western Front campaign. Original
-scenario by yyuegu. Unofficial continuation. Human vs Human advised.
+scenario by yyuegu. Unofficial continuation. Both sides Human
+recommended.
 
 71 Italian mainland ground units and HQs start frozen with zero
 movement. They can be released individually by enemy proximity or
@@ -12,11 +15,11 @@ attack. Sicily and Sardinia have their original garrisons.
 113 Western Allied divisions can reform once after permanent exit
 (including voluntary disbandment). After ten weeks, find the empty
 cadre in Soviet Reserves. Raise Max TOE and use Refit. Set Liverpool
-(72,158) as the shared Reserve TB Arrival Hex and deploy. Reassign
-HQs as needed.
+(72,158) as the shared Reserve TB Arrival Hex and order deployment.
+Reassign HQs as needed.
 
-Covered Rifle Divisions can take one support unit. Ports expanded
-(Gela 2, 10 British and 35 mainland ports +1). Western Axis
+Covered Rifle Divisions can take one direct support unit. Ports
+expanded (Gela 2, 10 British and 35 mainland ports +1). Western Axis
 formations in France, Belgium and the Netherlands outside Atlantic
 Wall garrisons start unfrozen and use normal movement rules from
 their first turn. Atlantic Wall garrisons retain their 26-turn
