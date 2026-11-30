@@ -1,6 +1,6 @@
 508a455bb16912754b2a00d8e11342c9d418f52c5838e886a72c1de284ede8e3  .gitattributes
 5a73ca9cd59e2c78b8bc27ff15750c87bb3f080256e69872cd425fb11403eee9  .gitignore
-f880998f02f0c8923891fcd7cfc1b2e8372394c3b00304035ba0788f6584bc5f  CHANGELOG.md
+5ba1eb054c5739ba4f514d54c2bfa56e859e786d667511fda97037b9bf5732f1  CHANGELOG.md
 2958788a8eb5531a3c6998e01a2df5b0c46685a5b5adb75f85bdba93e6afe17f  Dat/Scen/WITW+WITE v0.9.52.scn
 2f8eb4c67c627492c3d961b2a05f19edfe34d48e56614268309b35740e27a5ad  Dat/Scen/WITW+WITE v0.9.52.txt
 28af9935f43a0b6c487d62d25ee0eee769fc0ff3e6caadc664d215b0c818ae85  Dat/Scen/WITW+WITE v0.9.66.scn
@@ -28,6 +28,7 @@ d3f36a642761fc95ddf77ae87ae40a97af0d6c936b308da68a5f5a0413222b54  Patch-v0.9.67/
 a207b742f799d38f0673e7b2da56796935afdcf90ab8fd4231efe0283a653315  Patch-v0.9.67/Audit/43F-002-repair-continuity.json
 aa1e0f97edc441f964af320ab43c157dffd5ac04416d766f69428107986b11af  Patch-v0.9.67/Audit/43F-003-audit.json
 41a2660fba65e807475ed2256349839dbcf05bd430b9fda52162fe1f56e3b817  Patch-v0.9.67/Audit/43F-003-repair-continuity.json
+c5975bd9015055f6fdb455d112df25e9b8023dda95cc73c884fa89f33b63e8c4  Patch-v0.9.67/Audit/check_save_ready.py
 370b9674deb3eafd91b96fd202c7460d35b14d3b111039c7e7cda9f7a5990df6  Patch-v0.9.67/Audit/check_scope.py
 2bd930e166a881fb51e4dbce990ec0ae6634f2f9be9196d7466d77bd9d0444cf  Patch-v0.9.67/Audit/historical-43F/AS-balance.json
 930bbf80b53e49ea5d4574b81f2eefd0de67c89abc125a2ef1667c88fa805264  Patch-v0.9.67/Audit/historical-43F/Assault-HQ.json
@@ -40,6 +41,8 @@ aa1e0f97edc441f964af320ab43c157dffd5ac04416d766f69428107986b11af  Patch-v0.9.67/
 fc4c0a5f51da483ead9c2e4e4fb32ec222b51fe16b2ce50fe0da4e95915afa85  Patch-v0.9.67/Audit/historical-live/BG-manual-acceptance.json
 99bb7811448ee7b66cec526017152850f656f47db3ca7a2021c3f8fc5a7cce2e  Patch-v0.9.67/Audit/historical-live/BH3-strike-acceptance.json
 835b8f8ec1c3788f3272e6c5a018ab90988d7fb2a3ef13f40290915b9715683e  Patch-v0.9.67/Audit/historical-live/BH3-strike-weekly-acceptance.json
+3c97955b21bebd8fbf6da610114ef39c3fe1d9e5928132d3fe8d1f592802c91e  Patch-v0.9.67/Audit/save-ready-native.json
+6f11af842c47ccdb5edda786927d0a8c4073265c6320d7513fe16ae616a8cdf2  Patch-v0.9.67/Audit/save-ready-regression.json
 1b6715d577fd14c86fc60e6cc46998407d08f1d899e9962e90deff6fe8468027  Patch-v0.9.67/Audit/scenario-readback.json
 6efacdb64c95a7324ef752dbc68a320b8ceedabbdf3061e027fd60a0b2a3ed93  Patch-v0.9.67/Audit/scope-held-main-menu.json
 5ead53274661885a43ac56a8a28e4a99fbd12e54965967af76c5242c5fbb42fd  Patch-v0.9.67/Audit/scope-held-other-all-routes.json
@@ -48,7 +51,7 @@ fc4c0a5f51da483ead9c2e4e4fb32ec222b51fe16b2ce50fe0da4e95915afa85  Patch-v0.9.67/
 79cde1beb652ff9b03beace276d550f4b60d2b8d0e55c0a0e31ce0ed3860db1d  Patch-v0.9.67/Audit/scope-patch-opening.json
 115c140c709407c113ceb81ba0500f83a7b1588def693b49054aa6f470f80580  Patch-v0.9.67/Audit/scope-rearmed-third-turn.json
 c9e5563a475b49a78653d07ac269990756bbcdbc06731f9343ca15e71316a8c5  Patch-v0.9.67/Audit/scope-reference.json
-5ab51f2bc1d3b319ad3b256851b4c83f564ff7e821399ee9e50c910b3b20750d  Patch-v0.9.67/Audit/verification.json
+3ae3dd00ea7da260f49883e7b81d1952e497238df69868418c6f6cd75262015a  Patch-v0.9.67/Audit/verification.json
 034ac58358a249e5450aef1e4bf1f1fa2bc632407a63fdaa6d1f0ead7e764bb8  Patch-v0.9.67/Dat/Scen/000 WITW+WITE v0.9.67 Patch.scn
 643dcb71f1bbd7aed59067588e2c41d366333a934491a4b78b018ec547c73139  Patch-v0.9.67/Dat/Scen/000 WITW+WITE v0.9.67 Patch.txt
 50cde1ecd4d7bd4e7219b87d18e5c9b2655602f1e3f0c504d16f8253a7a1036c  Patch-v0.9.67/Mods/WITW-WITE-v0.9.67/Runtime/Start.cmd
@@ -61,7 +64,7 @@ f7cdbfa13f8fb4cae50388a61e1eb147a3cbf1444d80d1229a66a9444169616e  Patch-v0.9.67/
 dfb529fecb36532a2fd2a02b00486b563dab63cfa31363eee3bc3d816e3902d9  Patch-v0.9.67/Mods/WITW-WITE-v0.9.67/Runtime/campaign_load_probe.py
 28eb08fa8ac8bc90793fc5b5dd3d128c22d3b28d64f9d0e30ec16c4d7a095c06  Patch-v0.9.67/Mods/WITW-WITE-v0.9.67/Runtime/campaign_trucks.py
 b31bf4f4fbc8ac3d9ddfd3a02aa603f7a4860b9ca6259223c682cb8c578e7f52  Patch-v0.9.67/Mods/WITW-WITE-v0.9.67/Runtime/combined_patch.py
-ec97d68072b47ac51037b273f9e318f4fa00020f79de77c307d981d2ec064e71  Patch-v0.9.67/Mods/WITW-WITE-v0.9.67/Runtime/container_format.py
+2607eb7e5866ef0fa89e11b6f857b5e8cf74ff2c5e7cf8770c47d0a04b79a9d9  Patch-v0.9.67/Mods/WITW-WITE-v0.9.67/Runtime/container_format.py
 e6e4b0e2bb116ca2b42f60c5fbd091d18c5a02f0e93d088982b2f5ad8bde68cb  Patch-v0.9.67/Mods/WITW-WITE-v0.9.67/Runtime/damage_by_nation.py
 1aff0b4ce35f49ccc66cf2a5b9971ffa4dbbb5fc74d68dfb5c2b6dfec6baff19  Patch-v0.9.67/Mods/WITW-WITE-v0.9.67/Runtime/depot_bombing_types.py
 bf9ac4888b41043283adb3edec6d1575505973f07694083d13dcd53a8e0fcba4  Patch-v0.9.67/Mods/WITW-WITE-v0.9.67/Runtime/depot_intake.py
@@ -113,7 +116,7 @@ b6d38dfebbf743b043d4c1f3c8306190a1b7a49197aff4612c0b00c3cc4fb2e0  Patch-v0.9.67/
 774d5271373dbda52259d39a501d1ff6d5d8247c3df66e4c9f99481babe1e30f  Patch-v0.9.67/Mods/WITW-WITE-v0.9.67/Runtime/freight_accounts.py
 4942d0103b5d0e2d7cf5f4c6fef8ec5874bc6d1cdc023238ac5980d8959d156c  Patch-v0.9.67/Mods/WITW-WITE-v0.9.67/Runtime/game_target.py
 e0a9decca9f772e18575c2bac0a2adfc35a0163735ae405df74930da7c1878c3  Patch-v0.9.67/Mods/WITW-WITE-v0.9.67/Runtime/inspect_vehicle_logic.py
-ae89a173a7643aa3c16f5276209bd7b3f6073305f06ad5bb006906b22f2bd295  Patch-v0.9.67/Mods/WITW-WITE-v0.9.67/Runtime/launch.py
+b6854d04ab33439257b2cc228fc25ef2c6507c2c5c5b52b9b772ba8d7a0f7bb2  Patch-v0.9.67/Mods/WITW-WITE-v0.9.67/Runtime/launch.py
 ebf9ea9999d7047c212498ecad716b54a6927258d54c34f1468c094e7e133844  Patch-v0.9.67/Mods/WITW-WITE-v0.9.67/Runtime/load_completion_probe.py
 132cf0c800067435f3fab855f8880405e9d982d4ea48ffcaa91384a218b4cf03  Patch-v0.9.67/Mods/WITW-WITE-v0.9.67/Runtime/london_dispatch.py
 d58cfc64558cd3e837c1e699b7faf25d9ef6b3c0474ce91c88e59e12719a7f04  Patch-v0.9.67/Mods/WITW-WITE-v0.9.67/Runtime/nation-player-function-evidence.json
@@ -121,7 +124,7 @@ e8d60324b0a6f0b0797daeed3fc26a7dbf9b0fb9379f1af62aab0acda5b7f958  Patch-v0.9.67/
 2198ed8c4d271d72838af98424a0517fc5f6c67363ec7a5f595acfdbb96539f1  Patch-v0.9.67/Mods/WITW-WITE-v0.9.67/Runtime/native_workshop_trial.py
 432213d903307226f2c46f9a64e3d41279cc9d17a5d55258fae0001d8c4257af  Patch-v0.9.67/Mods/WITW-WITE-v0.9.67/Runtime/owned_factory.py
 5353e83c9a263963e82d430b50f36594ea5db66503330d9714adc7890d9844d9  Patch-v0.9.67/Mods/WITW-WITE-v0.9.67/Runtime/owned_lendlease.py
-1d3ef01b250f97e7697612f06bc122b6e6ca80cd2c631d2cc02b53a99f5bf606  Patch-v0.9.67/Mods/WITW-WITE-v0.9.67/Runtime/pair_captured_checkpoint.py
+d099c6e3748c0c04958d99f7f331dc6108c9d22fb920e57fa027785631b978fa  Patch-v0.9.67/Mods/WITW-WITE-v0.9.67/Runtime/pair_captured_checkpoint.py
 f7bcdf9cc7b6f8c190894a6fb8b001bb2e6cdc8d2e428aa1db5f60c39c817050  Patch-v0.9.67/Mods/WITW-WITE-v0.9.67/Runtime/peek_shadow_runtime.py
 9acb3699bb225d3b73b4afca4da8fe2d78255bc01ece360f6c8062c55ccabb1e  Patch-v0.9.67/Mods/WITW-WITE-v0.9.67/Runtime/play.cmd
 d4bba6c7c3afd9f97c44036c979a839d8029cd2e5e5e71f0c5cbe5376269e426  Patch-v0.9.67/Mods/WITW-WITE-v0.9.67/Runtime/requirements.txt
@@ -135,6 +138,7 @@ df3eb65c1eb71c871347cc2ea8b844fc92160aab77031393388ed130c255528c  Patch-v0.9.67/
 1236532d9a329314e55a73481787d7d73d6a1adccf4aac42b392da8881b44b7d  Patch-v0.9.67/Mods/WITW-WITE-v0.9.67/Runtime/running-game-code-manifest.json
 9c026967f4aab4db581c7dc39e4ad391972723ccb30a57d254ed93054a4094ce  Patch-v0.9.67/Mods/WITW-WITE-v0.9.67/Runtime/save_completion_probe.py
 3c3c685ec6eca08dc9cfc746a88f47cc92aa5743af55741febfc84d343a23171  Patch-v0.9.67/Mods/WITW-WITE-v0.9.67/Runtime/save_ledger_snapshot.py
+92e45fe52545aa76d39f05bba0aa02e237b9c5bc15c52670932ce3235a7d6f1d  Patch-v0.9.67/Mods/WITW-WITE-v0.9.67/Runtime/save_ready.py
 17564ed65d655e9d05531a848fd91af5358aa9b9cffac3ece9ecbf8c606201be  Patch-v0.9.67/Mods/WITW-WITE-v0.9.67/Runtime/scenario_scope.py
 91fdb0bde6843d130d2d89ee27e2cc89d4c9d08292434036bdd5c2b3830e613f  Patch-v0.9.67/Mods/WITW-WITE-v0.9.67/Runtime/service_core_bytes.py
 baa016929b5bb9946a2c59ecd70e3a5dcd461abff67fbb8cf4575b255b64d365  Patch-v0.9.67/Mods/WITW-WITE-v0.9.67/Runtime/service_fleet.py
@@ -168,10 +172,10 @@ bb156b5542c35ccf70330accc536a8bd46bb922cd1e4155d6c9b1b54f56e25c2  Patch-v0.9.67/
 180ddbbc9b19722e4ff03f9f8932c3c78beebc1a69aa2bed802e59732a56a8ee  Patch-v0.9.67/Optional/Allied-Symbols/Dat/Art/Units/NN_Counter9x9.tga
 ab550d3f6ec6863e28ed29a066573128aaefd28b2c04bcd4cb9bb669aaf15195  Patch-v0.9.67/Optional/Allied-Symbols/Dat/Scen/000 WITW+WITE v0.9.67 Patch AS.scn
 643dcb71f1bbd7aed59067588e2c41d366333a934491a4b78b018ec547c73139  Patch-v0.9.67/Optional/Allied-Symbols/Dat/Scen/000 WITW+WITE v0.9.67 Patch AS.txt
-fdb60b0f7c39bb667cb043ea8fd34fd3dbbac0cfa7b8266a0b296b5438026406  Patch-v0.9.67/README.md
-f2fa1db4112b8c0e111640f232bab8808d2faff2ee6cf946b7e63a711a5b14c5  Patch-v0.9.67/SHA256SUMS.txt
+c6f23e8b00a8f0a04a42d85c8d75bfdc037acf697ef816022aa6b28064728bfd  Patch-v0.9.67/README.md
+055deddb0726365ad513d5f028193944bc406a382a41dee32e8ec5c514ad6e3f  Patch-v0.9.67/SHA256SUMS.txt
 4d7c27098fd67bc74a816f492217d16b21357feb76376a482a9645c383fd7b2a  Patch-v0.9.67/Start-WITW-WITE-Patch.cmd
-64954199c5c4476241fd03fa22a14e72fa305538c21cf3bd88c99df5a3acb183  README.md
+545c5930095d28a5fa4a8f5c7478b084766f9f077d5d828a5811d972349e4b06  README.md
 07e4a04c64f0d0e30993b74ad0e99807db1ff7897257c0de7596e8aec4c2c5fe  data/airborne-formations.json
 6089f79f591fbc93d53acdf98728d70ae52395a1e82c119bbe03674da46b6452  data/arrival-air-groups.json
 c9d3fe3986ab6101cfbcf034055d37c238baa544cc57700e65bac7d99ea2e229  data/axis-reserve-releases.json

@@ -47,5 +47,21 @@
     "Central fuel, supplies/ammunition, training fuel and raw industrial resources remain shared",
     "Unassigned legacy trucks remain common",
     "No full-campaign or western AI acceptance"
-  ]
+  ],
+  "runtime_hotfix": {
+    "version": "v0.9.67.1",
+    "base_release": "v0.9.67",
+    "scenario_files_unchanged": true,
+    "save_ready_regressions": 9,
+    "scope_checks": 1800,
+    "native_start_before_save": "Audit/save-ready-native.json",
+    "full_week_rerun": false,
+    "accounting_pairing_body_ast_identical": true,
+    "changed_runtime_files": {
+      "container_format.py": "2607eb7e5866ef0fa89e11b6f857b5e8cf74ff2c5e7cf8770c47d0a04b79a9d9",
+      "launch.py": "b6854d04ab33439257b2cc228fc25ef2c6507c2c5c5b52b9b772ba8d7a0f7bb2",
+      "pair_captured_checkpoint.py": "d099c6e3748c0c04958d99f7f331dc6108c9d22fb920e57fa027785631b978fa",
+      "save_ready.py": "92e45fe52545aa76d39f05bba0aa02e237b9c5bc15c52670932ce3235a7d6f1d"
+    }
+  }
 }

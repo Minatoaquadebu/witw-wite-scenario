@@ -1,0 +1,15 @@
+{
+  "accepted": true,
+  "cases": 9,
+  "checks": [
+    "Parser byte/path parity",
+    "Complete save and lock spans pairing; unlock afterwards",
+    "Empty file, 2-byte prefix, missing footer and paused open writer never attach",
+    "Unsupported closed file refused and read handle released",
+    "Truncated gzip refused and read handle released",
+    "Bad gzip CRC refused and read handle released",
+    "Incomplete native frames refused and read handle released",
+    "Pairing exception propagates once, source lock released",
+    "Wait before initial native file creation"
+  ]
+}

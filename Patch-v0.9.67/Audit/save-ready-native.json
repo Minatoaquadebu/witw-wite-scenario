@@ -1,0 +1,11 @@
+{
+  "accepted": true,
+  "test": "D native game: launcher started at main menu BEFORE Pick Scenario and BEFORE Save a; automatic attach after actual native save",
+  "save_sha256": "ea7848beeaddb7d1fad36eb7e2f26fce141b3399b3b65805f8957e34de4ce936",
+  "matched_fields": 409600,
+  "active_runtime_entries": 44,
+  "source_errors": 0,
+  "phase_advanced": false,
+  "scope_enabled": true,
+  "parser_and_writer_lock": "Ready only after native file closed and gzip plus 36 frames validated"
+}

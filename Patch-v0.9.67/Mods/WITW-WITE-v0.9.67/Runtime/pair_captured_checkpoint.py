@@ -41,6 +41,16 @@ def same_books(first,second):
     return True
 
 def freeze_source(save,fresh=False):
+    if fresh:
+        from save_ready import completed_save
+        with completed_save(save) as ready:
+            source=_freeze_source(save,True)
+            assert hash_file(source)==ready['sha256'],'Opening changed while pairing'
+            return source
+    return _freeze_source(save,False)
+
+
+def _freeze_source(save,fresh=False):
     """Copy the selected prepaired opening into the immutable version store."""
     source=matching_save(save)
     if source!=save.resolve():return source

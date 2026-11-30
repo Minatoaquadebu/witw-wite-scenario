@@ -29,6 +29,11 @@ def crypt(data):
 
 def unpack(path):
     encoded = Path(path).read_bytes()
+    return unpack_bytes(encoded)
+
+
+def unpack_bytes(encoded):
+    """Decode one immutable snapshot, including gzip length and CRC checks."""
     compressed = crypt(encoded)
     assert compressed[:3] == b"\x1f\x8b\x08", "Not a supported scenario container"
     return gzip.decompress(compressed)

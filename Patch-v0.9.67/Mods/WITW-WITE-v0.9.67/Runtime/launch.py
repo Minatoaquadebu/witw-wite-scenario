@@ -6,8 +6,21 @@ from assault_hq_plus_one import select_game
 from campaign_config import TITLE
 from game_target import SAVES
 from native_trials import loadstate
-from scenario_scope import command,ScopeChanged
+from scenario_scope import command,ScopeChanged,open_scope,path_for,status
 from resume_after_game_load import resume,continue_campaign
+
+def wait_campaign(pid,title):
+    k,h,_=open_scope(pid)
+    try:
+        record=json.loads(path_for(pid).read_bytes())
+        while True:
+            current=status(k,h,record)
+            if not current['enabled']:raise ScopeChanged('Patch was disabled while waiting')
+            if current['effective'] and current['title']==title and not current['loading']:
+                if current['bound']:raise RuntimeError('A controller is already active for this game. Keep its console open.')
+                return
+            time.sleep(.2)
+    finally:k.CloseHandle(h)
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
@@ -29,6 +42,7 @@ def main():
     if mode=='new':
         print('In the game: Pick Scenario > '+TITLE+suffix+'. Save the untouched opening as a.sav; wait for ACTIVE before playing.',flush=True)
         source=folder/'a.sav'
+        wait_campaign(pid,TITLE+suffix)
         while not source.exists():time.sleep(.5)
         continue_campaign(pid,'43F',suffix,2,'a.sav',True,a.through,True)
     else:
@@ -46,3 +60,6 @@ if __name__=='__main__':
     try:main()
     except ScopeChanged as e:
         print(str(e)+' Controller stopped. Return to the main menu and restart Start.cmd to resume with matching books.',flush=True)
+    except TimeoutError as e:
+        print('START NOT COMPLETED: '+str(e),flush=True)
+        raise SystemExit(1)
