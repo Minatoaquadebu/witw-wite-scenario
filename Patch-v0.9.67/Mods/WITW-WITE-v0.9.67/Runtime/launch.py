@@ -8,8 +8,10 @@ from game_target import SAVES
 from native_trials import loadstate
 from scenario_scope import command,ScopeChanged,open_scope,path_for,status
 from resume_after_game_load import resume,continue_campaign
+from attempt_records import opening_ready,IdleStop,StartupConflict
+from save_ready import fingerprint
 
-def wait_campaign(pid,title):
+def wait_campaign(pid,title,source,baseline):
     k,h,_=open_scope(pid)
     try:
         record=json.loads(path_for(pid).read_bytes())
@@ -17,8 +19,8 @@ def wait_campaign(pid,title):
             current=status(k,h,record)
             if not current['enabled']:raise ScopeChanged('Patch was disabled while waiting')
             if current['effective'] and current['title']==title and not current['loading']:
-                if current['bound']:raise RuntimeError('A controller is already active for this game. Keep its console open.')
-                return
+                if current['bound']:raise StartupConflict('A controller is already active for this game. Keep its console open.')
+                if opening_ready(source,baseline,current['path']):return
             time.sleep(.2)
     finally:k.CloseHandle(h)
 
@@ -40,10 +42,14 @@ def main():
         if mode is None:raise ValueError('Choose 1 or 2')
     suffix=' AS' if a.symbols else '';folder=SAVES/(TITLE+suffix)
     if mode=='new':
-        print('In the game: Pick Scenario > '+TITLE+suffix+'. Save the untouched opening as a.sav; wait for ACTIVE before playing.',flush=True)
         source=folder/'a.sav'
-        wait_campaign(pid,TITLE+suffix)
-        while not source.exists():time.sleep(.5)
+        try:baseline=fingerprint(source)
+        except FileNotFoundError:baseline=None
+        if baseline is not None:
+            print('Existing a.sav found. To recover this untouched opening, LOAD a.sav in the game now. To start over, Pick Scenario and SAVE a again. Wait for ACTIVE before playing.',flush=True)
+        else:
+            print('In the game: Pick Scenario > '+TITLE+suffix+'. Save the untouched opening as a.sav; wait for ACTIVE before playing.',flush=True)
+        wait_campaign(pid,TITLE+suffix,source,baseline)
         continue_campaign(pid,'43F',suffix,2,'a.sav',True,a.through,True)
     else:
         expected=a.save or input('At the main menu, enter the paired checkpoint filename (example: Settled AP 002.sav): ').strip()
@@ -60,6 +66,8 @@ if __name__=='__main__':
     try:main()
     except ScopeChanged as e:
         print(str(e)+' Controller stopped. Return to the main menu and restart Start.cmd to resume with matching books.',flush=True)
-    except TimeoutError as e:
+    except IdleStop:
+        print('Controller stopped at the idle screen; runtime entries restored. Old run records were preserved.',flush=True)
+    except (TimeoutError,StartupConflict) as e:
         print('START NOT COMPLETED: '+str(e),flush=True)
         raise SystemExit(1)

@@ -1,0 +1,11 @@
+{
+  "accepted": true,
+  "cases": 4,
+  "checks": [
+    "Same PID/turn retries isolate captures, manifests, stops and statuses; preserve all old bytes",
+    "24 simultaneous record allocations remain unique and latest pointer is complete JSON",
+    "Turn and symbol pointers are separate; traversal refused; legacy lookup retained",
+    "Old a.sav waits on new SCN; explicit load or new save accepted; missing save waits"
+  ],
+  "scope": "Record allocation and source readiness; not concurrent native controllers"
+}

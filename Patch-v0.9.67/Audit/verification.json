@@ -49,6 +49,23 @@
     "No full-campaign or western AI acceptance"
   ],
   "runtime_hotfix": {
+    "version": "v0.9.67.2",
+    "base_release": "v0.9.67.1",
+    "scenario_files_unchanged": true,
+    "accounting_algorithm_unchanged": true,
+    "retry_regression_groups": 4,
+    "save_ready_regressions": 9,
+    "scope_checks": 1800,
+    "native": "Audit/retry-native.json",
+    "full_week_rerun": false,
+    "changed_runtime_files": {
+      "attempt_records.py": "1c918c470be0d1f7bfd2053a54d9256907b21cf2891ed3b713e14f5c69fbd4f7",
+      "audit_shadow_opening.py": "661e300aebc18a109c9823bc8cb1ca4a9025d86b138916e7b5f17c104b5ee722",
+      "launch.py": "ff1d756fbb5fa91c1b6981a60f51c287dc9f955e5a963ecec84d4edf67a6a4a1",
+      "shadow_runtime.py": "a90a6d80f500eb739030ab2b0e15565540207ecc211b577cc5a79afbe10fa098"
+    }
+  },
+  "previous_runtime_hotfix": {
     "version": "v0.9.67.1",
     "base_release": "v0.9.67",
     "scenario_files_unchanged": true,

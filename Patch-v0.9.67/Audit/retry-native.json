@@ -1,0 +1,15 @@
+{
+  "accepted": true,
+  "scenario": "000 WITW+WITE v0.9.67 Patch",
+  "same_process_successful_attachments": 3,
+  "matched_fields_per_attachment": 409600,
+  "installed_and_restored_entries_per_attachment": 44,
+  "pre_install_failure_and_recovery": true,
+  "all_bindings_released": true,
+  "legacy_capture_manifest_stop_preserved": true,
+  "existing_a_loaded_from_main_menu": true,
+  "turn_advanced": false,
+  "new_scenario_with_stale_a": "readiness regression only",
+  "full_week_rerun": false,
+  "symbol_native_test": false
+}

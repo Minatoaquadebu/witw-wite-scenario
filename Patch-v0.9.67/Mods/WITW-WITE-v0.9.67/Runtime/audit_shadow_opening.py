@@ -4,7 +4,10 @@ from campaign_trucks import OUT,dump,week,field
 from shadow_city_accounts import load_ledger
 import json,sys
 
-def audit(suffix,turn,case='43F',evidence=OUT):
+def audit(suffix,turn,case='43F',evidence=None):
+    if evidence is None:
+        from attempt_records import latest_directory
+        evidence=latest_directory(OUT,case,suffix,turn)
     from campaign_config import campaign_title
     folder=SAVES/campaign_title(case,suffix)
     runtime=json.loads((evidence/f'{case}{suffix}-{turn:03d}-runtime.json').read_bytes())

@@ -7,6 +7,7 @@ from owned_lendlease import build as lendlease
 from base_national_hq import build as hqs
 from pathlib import Path
 import json,subprocess
+from attempt_records import Attempt,IdleStop,StartupConflict
 
 def run(pid,suffix,turn,reserve_enabled=False,case='AP',source_name=None,service_enabled=False,priority_enabled=False,checkpoint_enabled=False,versioned=False,fresh=False,replay=None,bombing_enabled=False):
     assert case=='43F'
@@ -38,7 +39,8 @@ def run(pid,suffix,turn,reserve_enabled=False,case='AP',source_name=None,service
                 new_file(previous/log.name,log.read_bytes())
             dump(previous/'index.json',dict(visible=str(target),sha256=digest))
     else:
-        assert not target.exists()
+        if target.exists():
+            raise StartupConflict('This turn already has a native result. Choose RESUME with a paired checkpoint, or --replay to preserve and replay it. Existing saves were not changed.')
         evidence=OUT
     visible_source=source.resolve()
     if versioned:
@@ -46,14 +48,15 @@ def run(pid,suffix,turn,reserve_enabled=False,case='AP',source_name=None,service
         from pair_captured_checkpoint import freeze_source
         assert not fresh or turn==2
         source=freeze_source(visible_source,fresh)
-    stop_file=evidence/f'{case}{suffix}-{turn:03d}.stop'
-    assert not stop_file.exists(),'Stale explicit stop request'
+    stop_file=evidence/f'{case}{suffix}-{turn:03d}.stop' if replay else None
+    if replay:assert not stop_file.exists(),'Stale explicit stop request'
     prior_city=source.with_suffix('.city-trucks.json')
     initial=None if turn==2 and not prior_city.exists() else load_ledger(prior_city,source)
     k=kernel_api();m=module(k,pid);h=k.OpenProcess(0x438,False,pid);assert h
     g=SideGuards(k,h,pid,m['base'])
     from scenario_scope import Binding,ScopeChanged,status
     binding=None
+    attempt=None
     assert title in subprocess.check_output(['powershell','-NoProfile','-Command',f'(Get-Process -Id {pid}).MainWindowTitle'],encoding='utf8',errors='replace')
     def select(a,old,new):
         assert read(k,h,a,len(old))==old
@@ -69,6 +72,11 @@ def run(pid,suffix,turn,reserve_enabled=False,case='AP',source_name=None,service
         from verify_shadow_source import verify
         checkpoint=verify(k,h,m['base'],source)
         binding=Binding(pid,k,h,m['base'])
+        if not replay:
+            attempt=Attempt(OUT,case,suffix,turn,pid,source,hash_file(source))
+            evidence=attempt.directory
+            stop_file=evidence/f'{case}{suffix}-{turn:03d}.stop'
+            print('Run records:',evidence,flush=True)
         shadow=allocate(g,initial);chosen,relocations=redirect(rules(m['base']),m['base'],shadow)
         selected=g.build(chosen)
         from shadow_depot_guard import wrap
@@ -114,7 +122,7 @@ def run(pid,suffix,turn,reserve_enabled=False,case='AP',source_name=None,service
         selected=binding.wrap(g,selected)
         filenames=('scenario_scope.py','campaign_config.py','game_target.py','shadow_runtime.py','shadow_city_accounts.py','shadow_depot_guard.py','shadow_repair_settlement.py','donor_runtime.py','base_national_hq.py','owned_factory.py','owned_lendlease.py','unit_ready_returns.py','reserve_fleet.py','reserve_fleet_core.c','reserve_fleet_core.obj')
         if service_enabled:filenames+=('service_fleet.py','service_fleet_core.c','service_fleet_core.obj','service_repair_settlement.py')
-        filenames+=('verify_shadow_source.py',)
+        filenames+=('verify_shadow_source.py','attempt_records.py',)
         if priority_enabled:filenames+=('service_priority.py','service_priority_core.c','service_priority_core.obj')
         if checkpoint_enabled:filenames+=('save_ledger_snapshot.py','save_completion_probe.py','pair_captured_checkpoint.py')
         if bombing_enabled:filenames+=('depot_bombing_types.py',)
@@ -125,6 +133,7 @@ def run(pid,suffix,turn,reserve_enabled=False,case='AP',source_name=None,service
         with ExitStack() as restore:
             binding.check()
             for a,o,n in selected:select(a,o,n);restore.callback(select,a,n,o)
+            if attempt:attempt.update('active',matched_fields=checkpoint['matched_fields'],installed_entries=len(selected))
             print('AP external city ledger ACTIVE; source',source,'target',target,flush=True)
             # Player planning has no fixed time limit. An explicit stop file
             # still restores hooks at an idle screen, including between turns.
@@ -134,7 +143,7 @@ def run(pid,suffix,turn,reserve_enabled=False,case='AP',source_name=None,service
                     while status(k,h,binding.record)['loading']:time.sleep(.1)
                     time.sleep(1)
                     raise
-                if stop_file.exists():raise RuntimeError('Explicit idle-screen stop request; restoring hooks')
+                if stop_file.exists():raise IdleStop('Explicit idle-screen stop request; restoring hooks')
                 if save_state:
                     events=list(completed(k,h,save_state,save_capacity,len(saves),rolling=versioned))
                     for position,(index,path,data) in enumerate(events):
@@ -206,7 +215,13 @@ def run(pid,suffix,turn,reserve_enabled=False,case='AP',source_name=None,service
         if replay:
             dump(evidence/f'{case}{suffix}-{turn:03d}-settled.json',dict(save=str(settled),sha256=hash_file(settled)))
         print('AP saved native autosave and paired independent ledger; hooks restored.',flush=True)
+        if attempt:attempt.update('completed',settled=str(settled),settled_sha256=hash_file(settled),runtime=str(runtime_file))
         return settled
+    except BaseException as failure:
+        if attempt:
+            try:attempt.update('stopped' if isinstance(failure,IdleStop) else 'failed',error_type=type(failure).__name__,error=str(failure))
+            except OSError as log_failure:print('Could not update attempt status:',log_failure,flush=True)
+        raise
     finally:
         if binding:
             binding.close()
