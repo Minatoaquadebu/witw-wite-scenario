@@ -1,0 +1,509 @@
+{
+  "method": "Native ship account selector and debit/credit helpers executed offline. This is not a weekly return or order-path test.",
+  "results": [
+    {
+      "edition": "plain",
+      "variant": "baseline",
+      "cases": [
+        {
+          "side": 1,
+          "sea": 2,
+          "account": 1,
+          "model": 1477,
+          "ready": 25,
+          "debit_one": 24,
+          "return_one": 25,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 1,
+          "sea": 2,
+          "account": 1,
+          "model": 1478,
+          "ready": 100,
+          "debit_one": 99,
+          "return_one": 100,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 1,
+          "sea": 3,
+          "account": 4,
+          "model": 1477,
+          "ready": 15,
+          "debit_one": 14,
+          "return_one": 15,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 1,
+          "sea": 3,
+          "account": 4,
+          "model": 1478,
+          "ready": 50,
+          "debit_one": 49,
+          "return_one": 50,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 2,
+          "sea": 2,
+          "account": 33,
+          "model": 1477,
+          "ready": 620,
+          "debit_one": 619,
+          "return_one": 620,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 2,
+          "sea": 2,
+          "account": 33,
+          "model": 1478,
+          "ready": 2100,
+          "debit_one": 2099,
+          "return_one": 2100,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 2,
+          "sea": 3,
+          "account": 34,
+          "model": 1477,
+          "ready": 25,
+          "debit_one": 24,
+          "return_one": 25,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 2,
+          "sea": 3,
+          "account": 34,
+          "model": 1478,
+          "ready": 100,
+          "debit_one": 99,
+          "return_one": 100,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 2,
+          "sea": 4,
+          "account": 35,
+          "model": 1477,
+          "ready": 5,
+          "debit_one": 4,
+          "return_one": 5,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 2,
+          "sea": 4,
+          "account": 35,
+          "model": 1478,
+          "ready": 20,
+          "debit_one": 19,
+          "return_one": 20,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 2,
+          "sea": 5,
+          "account": 36,
+          "model": 1477,
+          "ready": 5,
+          "debit_one": 4,
+          "return_one": 5,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 2,
+          "sea": 5,
+          "account": 36,
+          "model": 1478,
+          "ready": 20,
+          "debit_one": 19,
+          "return_one": 20,
+          "other_accounts_unchanged": true
+        }
+      ]
+    },
+    {
+      "edition": "plain",
+      "variant": "candidate",
+      "cases": [
+        {
+          "side": 1,
+          "sea": 2,
+          "account": 1,
+          "model": 1477,
+          "ready": 25,
+          "debit_one": 24,
+          "return_one": 25,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 1,
+          "sea": 2,
+          "account": 1,
+          "model": 1478,
+          "ready": 100,
+          "debit_one": 99,
+          "return_one": 100,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 1,
+          "sea": 3,
+          "account": 4,
+          "model": 1477,
+          "ready": 15,
+          "debit_one": 14,
+          "return_one": 15,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 1,
+          "sea": 3,
+          "account": 4,
+          "model": 1478,
+          "ready": 50,
+          "debit_one": 49,
+          "return_one": 50,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 2,
+          "sea": 2,
+          "account": 33,
+          "model": 1477,
+          "ready": 620,
+          "debit_one": 619,
+          "return_one": 620,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 2,
+          "sea": 2,
+          "account": 33,
+          "model": 1478,
+          "ready": 2100,
+          "debit_one": 2099,
+          "return_one": 2100,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 2,
+          "sea": 3,
+          "account": 34,
+          "model": 1477,
+          "ready": 25,
+          "debit_one": 24,
+          "return_one": 25,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 2,
+          "sea": 3,
+          "account": 34,
+          "model": 1478,
+          "ready": 100,
+          "debit_one": 99,
+          "return_one": 100,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 2,
+          "sea": 4,
+          "account": 35,
+          "model": 1477,
+          "ready": 5,
+          "debit_one": 4,
+          "return_one": 5,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 2,
+          "sea": 4,
+          "account": 35,
+          "model": 1478,
+          "ready": 20,
+          "debit_one": 19,
+          "return_one": 20,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 2,
+          "sea": 5,
+          "account": 36,
+          "model": 1477,
+          "ready": 5,
+          "debit_one": 4,
+          "return_one": 5,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 2,
+          "sea": 5,
+          "account": 36,
+          "model": 1478,
+          "ready": 20,
+          "debit_one": 19,
+          "return_one": 20,
+          "other_accounts_unchanged": true
+        }
+      ]
+    },
+    {
+      "edition": "patch",
+      "variant": "baseline",
+      "cases": [
+        {
+          "side": 1,
+          "sea": 2,
+          "account": 1,
+          "model": 1477,
+          "ready": 25,
+          "debit_one": 24,
+          "return_one": 25,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 1,
+          "sea": 2,
+          "account": 1,
+          "model": 1478,
+          "ready": 100,
+          "debit_one": 99,
+          "return_one": 100,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 1,
+          "sea": 3,
+          "account": 4,
+          "model": 1477,
+          "ready": 15,
+          "debit_one": 14,
+          "return_one": 15,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 1,
+          "sea": 3,
+          "account": 4,
+          "model": 1478,
+          "ready": 50,
+          "debit_one": 49,
+          "return_one": 50,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 2,
+          "sea": 2,
+          "account": 33,
+          "model": 1477,
+          "ready": 525,
+          "debit_one": 524,
+          "return_one": 525,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 2,
+          "sea": 2,
+          "account": 33,
+          "model": 1478,
+          "ready": 3115,
+          "debit_one": 3114,
+          "return_one": 3115,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 2,
+          "sea": 3,
+          "account": 34,
+          "model": 1477,
+          "ready": 25,
+          "debit_one": 24,
+          "return_one": 25,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 2,
+          "sea": 3,
+          "account": 34,
+          "model": 1478,
+          "ready": 100,
+          "debit_one": 99,
+          "return_one": 100,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 2,
+          "sea": 4,
+          "account": 35,
+          "model": 1477,
+          "ready": 5,
+          "debit_one": 4,
+          "return_one": 5,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 2,
+          "sea": 4,
+          "account": 35,
+          "model": 1478,
+          "ready": 20,
+          "debit_one": 19,
+          "return_one": 20,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 2,
+          "sea": 5,
+          "account": 36,
+          "model": 1477,
+          "ready": 5,
+          "debit_one": 4,
+          "return_one": 5,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 2,
+          "sea": 5,
+          "account": 36,
+          "model": 1478,
+          "ready": 20,
+          "debit_one": 19,
+          "return_one": 20,
+          "other_accounts_unchanged": true
+        }
+      ]
+    },
+    {
+      "edition": "patch",
+      "variant": "candidate",
+      "cases": [
+        {
+          "side": 1,
+          "sea": 2,
+          "account": 1,
+          "model": 1477,
+          "ready": 25,
+          "debit_one": 24,
+          "return_one": 25,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 1,
+          "sea": 2,
+          "account": 1,
+          "model": 1478,
+          "ready": 100,
+          "debit_one": 99,
+          "return_one": 100,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 1,
+          "sea": 3,
+          "account": 4,
+          "model": 1477,
+          "ready": 15,
+          "debit_one": 14,
+          "return_one": 15,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 1,
+          "sea": 3,
+          "account": 4,
+          "model": 1478,
+          "ready": 50,
+          "debit_one": 49,
+          "return_one": 50,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 2,
+          "sea": 2,
+          "account": 33,
+          "model": 1477,
+          "ready": 525,
+          "debit_one": 524,
+          "return_one": 525,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 2,
+          "sea": 2,
+          "account": 33,
+          "model": 1478,
+          "ready": 3115,
+          "debit_one": 3114,
+          "return_one": 3115,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 2,
+          "sea": 3,
+          "account": 34,
+          "model": 1477,
+          "ready": 25,
+          "debit_one": 24,
+          "return_one": 25,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 2,
+          "sea": 3,
+          "account": 34,
+          "model": 1478,
+          "ready": 100,
+          "debit_one": 99,
+          "return_one": 100,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 2,
+          "sea": 4,
+          "account": 35,
+          "model": 1477,
+          "ready": 5,
+          "debit_one": 4,
+          "return_one": 5,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 2,
+          "sea": 4,
+          "account": 35,
+          "model": 1478,
+          "ready": 20,
+          "debit_one": 19,
+          "return_one": 20,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 2,
+          "sea": 5,
+          "account": 36,
+          "model": 1477,
+          "ready": 5,
+          "debit_one": 4,
+          "return_one": 5,
+          "other_accounts_unchanged": true
+        },
+        {
+          "side": 2,
+          "sea": 5,
+          "account": 36,
+          "model": 1478,
+          "ready": 20,
+          "debit_one": 19,
+          "return_one": 20,
+          "other_accounts_unchanged": true
+        }
+      ]
+    }
+  ]
+}

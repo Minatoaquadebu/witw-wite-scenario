@@ -1,0 +1,16 @@
+{
+  "count": 1,
+  "capacity": 64,
+  "rows": [
+    {
+      "side": 2,
+      "sea": 1,
+      "minimum": 5,
+      "before": 4,
+      "account": 12,
+      "model": 1478,
+      "added": 1
+    }
+  ],
+  "entry_restored": true
+}

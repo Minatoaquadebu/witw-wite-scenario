@@ -1,0 +1,17 @@
+[
+  {
+    "opening": 4,
+    "initial_records": 0,
+    "all_stock_bytes_registers_and_flags_identical": true
+  },
+  {
+    "opening": 5,
+    "initial_records": 0,
+    "all_stock_bytes_registers_and_flags_identical": true
+  },
+  {
+    "opening": 4,
+    "initial_records": 64,
+    "all_stock_bytes_registers_and_flags_identical": true
+  }
+]

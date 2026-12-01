@@ -1,0 +1,30 @@
+[
+  {
+    "file": "Dat/Scen/WITW+WITE v0.9.69.scn",
+    "sha256": "e5730125dcc9a38c2ebec3464f61913f9c196a4d7cf6f9e8f4c9ea42bb8c1ba2",
+    "tested_r3_sha256": "7691d4c225da384560c7445c3763bc33de28d2bd6a9b0561f2f56c7316d056f6",
+    "release_title_only_difference": true,
+    "other_tested_payload_bytes_identical": true
+  },
+  {
+    "file": "Optional/Allied-Symbols/Dat/Scen/WITW+WITE v0.9.69 Allied Symbols.scn",
+    "sha256": "6c97baec7c759dd3236d5f1d8c57a4ff9ec0120049a3a23ba7cc1790d9292956",
+    "tested_r3_sha256": "5e0d9d023de365a354466fac1110fb425c21f963d0bfd3d3d638ab7132b6ea17",
+    "release_title_only_difference": true,
+    "other_tested_payload_bytes_identical": true
+  },
+  {
+    "file": "Patch-v0.9.67/Dat/Scen/000 WITW+WITE v0.9.67 Patch.scn",
+    "sha256": "3ddc01cedd03c2f3f9bf696b49a83dc10d491e2e320bbab77b6d102b3a3a1baf",
+    "tested_r3_sha256": "3ddc01cedd03c2f3f9bf696b49a83dc10d491e2e320bbab77b6d102b3a3a1baf",
+    "release_title_only_difference": false,
+    "other_tested_payload_bytes_identical": true
+  },
+  {
+    "file": "Patch-v0.9.67/Optional/Allied-Symbols/Dat/Scen/000 WITW+WITE v0.9.67 Patch AS.scn",
+    "sha256": "fbb99d0de321c34fa18d1c8d8b6ad2f075a2b97d80e1c55d240cd670408ae5e1",
+    "tested_r3_sha256": "fbb99d0de321c34fa18d1c8d8b6ad2f075a2b97d80e1c55d240cd670408ae5e1",
+    "release_title_only_difference": false,
+    "other_tested_payload_bytes_identical": true
+  }
+]

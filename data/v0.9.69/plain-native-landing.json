@@ -1,0 +1,258 @@
+{
+  "edition": "Plain",
+  "before_sha": "7e4a230d9f1a118607ad29c6da3249b33edbe5ef12a27e181319dc30617cbd3e",
+  "after_sha": "7076c56f1bf9009188b91669464f7e0801383286fe48e926e468b901799fe695",
+  "units": [
+    {
+      "uid": 11585,
+      "name": "3rd",
+      "before_xy": [
+        146,
+        294
+      ],
+      "after_xy": [
+        146,
+        293
+      ],
+      "before_mode": 2,
+      "after_mode": 0,
+      "expected": [
+        146,
+        293
+      ],
+      "nation_before": 12,
+      "nation_after": 12
+    },
+    {
+      "uid": 11583,
+      "name": "1st",
+      "before_xy": [
+        147,
+        294
+      ],
+      "after_xy": [
+        147,
+        293
+      ],
+      "before_mode": 2,
+      "after_mode": 0,
+      "expected": [
+        147,
+        293
+      ],
+      "nation_before": 12,
+      "nation_after": 12
+    },
+    {
+      "uid": 11599,
+      "name": "45th",
+      "before_xy": [
+        148,
+        295
+      ],
+      "after_xy": [
+        149,
+        294
+      ],
+      "before_mode": 2,
+      "after_mode": 0,
+      "expected": [
+        149,
+        294
+      ],
+      "nation_before": 12,
+      "nation_after": 12
+    },
+    {
+      "uid": 11642,
+      "name": "51st",
+      "before_xy": [
+        154,
+        297
+      ],
+      "after_xy": [
+        154,
+        296
+      ],
+      "before_mode": 2,
+      "after_mode": 0,
+      "expected": [
+        154,
+        296
+      ],
+      "nation_before": 12,
+      "nation_after": 12
+    },
+    {
+      "uid": 11650,
+      "name": "1st",
+      "before_xy": [
+        154,
+        297
+      ],
+      "after_xy": [
+        154,
+        296
+      ],
+      "before_mode": 2,
+      "after_mode": 0,
+      "expected": [
+        154,
+        296
+      ],
+      "nation_before": 12,
+      "nation_after": 12
+    },
+    {
+      "uid": 11636,
+      "name": "5th",
+      "before_xy": [
+        155,
+        293
+      ],
+      "after_xy": [
+        154,
+        293
+      ],
+      "before_mode": 2,
+      "after_mode": 0,
+      "expected": [
+        154,
+        293
+      ],
+      "nation_before": 12,
+      "nation_after": 12
+    },
+    {
+      "uid": 11641,
+      "name": "50th",
+      "before_xy": [
+        154,
+        295
+      ],
+      "after_xy": [
+        153,
+        295
+      ],
+      "before_mode": 2,
+      "after_mode": 0,
+      "expected": [
+        153,
+        295
+      ],
+      "nation_before": 12,
+      "nation_after": 12
+    },
+    {
+      "uid": 11784,
+      "name": "231st",
+      "before_xy": [
+        154,
+        295
+      ],
+      "after_xy": [
+        153,
+        295
+      ],
+      "before_mode": 2,
+      "after_mode": 0,
+      "expected": [
+        153,
+        295
+      ],
+      "nation_before": 12,
+      "nation_after": 12
+    }
+  ],
+  "beaches": [
+    {
+      "xy": [
+        146,
+        293
+      ],
+      "city": 696,
+      "name": "Licata",
+      "owner": 2,
+      "port": 200,
+      "depot": 2,
+      "freight": 8558,
+      "terrain_before": 1,
+      "terrain_after": 1
+    },
+    {
+      "xy": [
+        147,
+        293
+      ],
+      "city": 8191,
+      "name": "temporary port",
+      "owner": 2,
+      "port": 200,
+      "depot": 2,
+      "freight": 10860,
+      "terrain_before": 1,
+      "terrain_after": 1
+    },
+    {
+      "xy": [
+        149,
+        294
+      ],
+      "city": 8190,
+      "name": "temporary port",
+      "owner": 2,
+      "port": 200,
+      "depot": 2,
+      "freight": 13000,
+      "terrain_before": 1,
+      "terrain_after": 1
+    },
+    {
+      "xy": [
+        153,
+        295
+      ],
+      "city": 547,
+      "name": "Noto",
+      "owner": 2,
+      "port": 200,
+      "depot": 2,
+      "freight": 14000,
+      "terrain_before": 1,
+      "terrain_after": 1
+    },
+    {
+      "xy": [
+        154,
+        293
+      ],
+      "city": 549,
+      "name": "Siracusa",
+      "owner": 2,
+      "port": 200,
+      "depot": 2,
+      "freight": 11000,
+      "terrain_before": 8,
+      "terrain_after": 8
+    },
+    {
+      "xy": [
+        154,
+        296
+      ],
+      "city": 725,
+      "name": "Pachino",
+      "owner": 2,
+      "port": 200,
+      "depot": 2,
+      "freight": 16135,
+      "terrain_before": 1,
+      "terrain_after": 1
+    }
+  ],
+  "all_six_actual_landings": true,
+  "eight_combat_units_unloaded": true,
+  "all_six_allied_ports_and_depots": true,
+  "steam_untouched": true,
+  "patch_native_test": false
+}

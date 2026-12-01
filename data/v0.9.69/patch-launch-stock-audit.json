@@ -1,0 +1,19 @@
+{
+  "edition": "patch",
+  "actual_new_campaign": true,
+  "all_other_39_ready_accounts_unchanged": true,
+  "all_40_pending_accounts_unchanged": true,
+  "no_added_ships": true,
+  "rows": [
+    {
+      "model": 1477,
+      "debited": 78,
+      "physical_increase": 78
+    },
+    {
+      "model": 1478,
+      "debited": 78,
+      "physical_increase": 78
+    }
+  ]
+}

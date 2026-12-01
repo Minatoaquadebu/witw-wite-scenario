@@ -1,0 +1,27 @@
+{
+  "fresh_patch_campaign": true,
+  "troop_refund_exact_to_original_pool": true,
+  "zero_account_remains_empty": true,
+  "axis_accounts_unchanged_in_allied_logistics": true,
+  "rows": [
+    {
+      "model": 1477,
+      "ready_vessels_removed_from_two_hqs": 21,
+      "remaining_ready_vessels": 0,
+      "ready33_before": 449,
+      "ready33_after": 470
+    },
+    {
+      "model": 1478,
+      "ready_vessels_removed_from_two_hqs": 21,
+      "remaining_ready_vessels": 0,
+      "ready33_before": 2603,
+      "ready33_after": 2561
+    }
+  ],
+  "recognized_allied_cargo_before": 3224,
+  "recognized_allied_cargo_after": 3174,
+  "native_cargo_losses": 50,
+  "ready_cargo_balance_residual": 0,
+  "cargo_ready_inventory_balanced": true
+}

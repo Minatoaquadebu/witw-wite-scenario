@@ -1,0 +1,17 @@
+{
+  "ordinary_german_troop_ships_used": 3,
+  "returned_to_german_pool": 2,
+  "native_return_losses": 1,
+  "pending_after": 0,
+  "allied_usable_accounts_unchanged": true,
+  "automatic_axis_sea_routes": [
+    "Bremen ships 4814 freight to Naples !!!!!",
+    "Hamburg ships 8000 freight to Antwerp !!!!!",
+    "Gdynia ships 4135 freight to Riga !!!!!",
+    "Hamburg ships 8000 freight to Marseille !!!!!",
+    "Bremen ships 4000 freight to Naples !!!!!",
+    "Hamburg ships 4000 freight to Antwerp !!!!!",
+    "Gdynia ships 4000 freight to Riga !!!!!",
+    "Hamburg ships 4000 freight to Marseille !!!!!"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "method": "Normal D-game reload of exact paired c.sav, full release controller, native turn; passive bounded observer at native minimum-fleet calculation",
+  "source_sha256": "ca4d2222230290406aea521b1459400239e9e85bd10ab046e1ef8d1bfeffaf97",
+  "matched_fields": 409600,
+  "installed_entries": 44,
+  "restored_entries": 44,
+  "observer_entry_restored": true,
+  "runtime_errors": 0,
+  "live_minimum_additions": [
+    {
+      "side": 2,
+      "sea": 1,
+      "minimum": 5,
+      "before": 4,
+      "account": 12,
+      "model": 1478,
+      "added": 1
+    }
+  ],
+  "ready_ship_rows": [
+    {
+      "model": 1477,
+      "before": 618,
+      "native_minimum_added": 0,
+      "after": 618,
+      "native_losses": 0,
+      "residual": 0
+    },
+    {
+      "model": 1478,
+      "before": 3480,
+      "native_minimum_added": 1,
+      "after": 3443,
+      "native_losses": 38,
+      "residual": 0
+    }
+  ],
+  "axis_usable_accounts_unchanged": true,
+  "zero_account_unchanged": true,
+  "allied_ordinary_pending_troop_before": 11,
+  "allied_ordinary_pending_troop_after": 0,
+  "accounting_passed": true
+}

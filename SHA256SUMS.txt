@@ -1,10 +1,10 @@
-508a455bb16912754b2a00d8e11342c9d418f52c5838e886a72c1de284ede8e3  .gitattributes
+085f213178e2665348074d84e4196d6635bb4f1cf7353b6f21b5864fb33999d5  .gitattributes
 5a73ca9cd59e2c78b8bc27ff15750c87bb3f080256e69872cd425fb11403eee9  .gitignore
-89b56ec3c7a3992e8894d6aacf0ab85286cf67da2eca8d6592a7fca3ad5ceba8  CHANGELOG.md
+cd29832376d5904f94fe0893402ce6030d5d98c649eeeac4460f9eb4f6f0fe07  CHANGELOG.md
 2958788a8eb5531a3c6998e01a2df5b0c46685a5b5adb75f85bdba93e6afe17f  Dat/Scen/WITW+WITE v0.9.52.scn
 2f8eb4c67c627492c3d961b2a05f19edfe34d48e56614268309b35740e27a5ad  Dat/Scen/WITW+WITE v0.9.52.txt
-f43e5a9331b3153963b93e6e87911bde136504c52a969d7b86fe1663514f8aa1  Dat/Scen/WITW+WITE v0.9.68.scn
-a7c6989c197d9aad15482da99da3933a2bbbad7e997631fa5450d2db05925eb6  Dat/Scen/WITW+WITE v0.9.68.txt
+e5730125dcc9a38c2ebec3464f61913f9c196a4d7cf6f9e8f4c9ea42bb8c1ba2  Dat/Scen/WITW+WITE v0.9.69.scn
+73cb16d0180aed29c10b3ae25d699b6667ef5d6d8832ca62c1955cff9644d27e  Dat/Scen/WITW+WITE v0.9.69.txt
 9dbc669bbb7f07f7a0f8a784b71e7b9b59514f2ac3e082689b8ed72370a61503  Optional/Allied-Symbols/Dat/Art/Units/Counter18x18.tga
 802bc8d675d1ab5d8e42919a1bf14234b2b8fde66865d84c0200575ddc9089ca  Optional/Allied-Symbols/Dat/Art/Units/Counter28x28.tga
 ada50e6b60e9146e73cfd9fed3ba9cea6da62b663c8650d7f495dd334d6f8c3b  Optional/Allied-Symbols/Dat/Art/Units/Counter36x36.tga
@@ -19,9 +19,9 @@ bb156b5542c35ccf70330accc536a8bd46bb922cd1e4155d6c9b1b54f56e25c2  Optional/Allie
 180ddbbc9b19722e4ff03f9f8932c3c78beebc1a69aa2bed802e59732a56a8ee  Optional/Allied-Symbols/Dat/Art/Units/NN_Counter9x9.tga
 12283a8fbf65854084cee753415c84307aae347460a3f660bca269b940c904c9  Optional/Allied-Symbols/Dat/Scen/WITW+WITE v0.9.52 Allied Symbols.scn
 b2d0dff20c135ce6fb97ba0a8a9cd5c0292f1da71ee0e480cb71b9dabc975426  Optional/Allied-Symbols/Dat/Scen/WITW+WITE v0.9.52 Allied Symbols.txt
-9c47f9d69c2ec65b59beb0d3ea4ab3553e082a1ec46fdb989c25dfbdb002c5f1  Optional/Allied-Symbols/Dat/Scen/WITW+WITE v0.9.68 Allied Symbols.scn
-ab71b126c5fd29f5b2ac24d0b67b301d8d4b104315b716e8bdc032eba62b3a9a  Optional/Allied-Symbols/Dat/Scen/WITW+WITE v0.9.68 Allied Symbols.txt
-475e4f6b2f2f221a334ded91d588ed09cb2440054a96b4eb14644a74b0ba4325  Optional/Allied-Symbols/README.zh-CN.md
+6c97baec7c759dd3236d5f1d8c57a4ff9ec0120049a3a23ba7cc1790d9292956  Optional/Allied-Symbols/Dat/Scen/WITW+WITE v0.9.69 Allied Symbols.scn
+acd68457e2c1aa62c5a4db744e023afb913a57056249081bdd0d1ea165ee1398  Optional/Allied-Symbols/Dat/Scen/WITW+WITE v0.9.69 Allied Symbols.txt
+a734c067e3ab9bf72485efe7a3194b75a0112f686bac60d984ea6ce5052b8aa5  Optional/Allied-Symbols/README.zh-CN.md
 7ca553f530b0cc543afb21a8b9396b7ef54b436a3d432a72c64fcb3204f613c5  Optional/Allied-Symbols/manifest.json
 7ef6681b41b1cf512999d6d9c9c49e4ba4e7fdd8c7be4580101ed351aa7367b8  Optional/Allied-Symbols/preview.png
 d3f36a642761fc95ddf77ae87ae40a97af0d6c936b308da68a5f5a0413222b54  Patch-v0.9.67/Audit/43F-002-audit.json
@@ -31,6 +31,22 @@ aa1e0f97edc441f964af320ab43c157dffd5ac04416d766f69428107986b11af  Patch-v0.9.67/
 b52b202095c599488e92fd1ae8fa35653a86accf887424fb46c4bc1e1c161c7d  Patch-v0.9.67/Audit/check_attempt_records.py
 c5975bd9015055f6fdb455d112df25e9b8023dda95cc73c884fa89f33b63e8c4  Patch-v0.9.67/Audit/check_save_ready.py
 370b9674deb3eafd91b96fd202c7460d35b14d3b111039c7e7cda9f7a5990df6  Patch-v0.9.67/Audit/check_scope.py
+65a0e7a0c69691f3452636b1a3aa66a4452e07382d224fc1203eda827e52eef9  Patch-v0.9.67/Audit/coastal69/README.md
+ef5d7939a3e800276ffb03d06e6f6845f0393a0c044b00aed7c86b3ba8f703c7  Patch-v0.9.67/Audit/coastal69/coastal-changes.json
+fcede746cba685cfcc46e8ad491f8952688f467df2432a40592360db999699b6  Patch-v0.9.67/Audit/coastal69/four-edition-final-scope.json
+9159837ae99b928ea4270f3919243151c06d7a711a80193c45ed2e5f851954bb  Patch-v0.9.67/Audit/coastal69/minimum-observer-selftest.json
+b899904b6ca99d0f7dee34ba0e5bea8fc213086c3723050298881ec0ba5391c4  Patch-v0.9.67/Audit/coastal69/native-account-arithmetic.json
+33634705e81b38c904b22e6fd9d126220f47dc8f1cfdb03170cd234982e81db2  Patch-v0.9.67/Audit/coastal69/native-excess-stores.json
+b6f74edee39230248e4b5e6038b9a8acdeecd3bc45c214434d0b019dfd81ebc0  Patch-v0.9.67/Audit/coastal69/native-minimum-observation.json
+43ad1023febee8800fcda53cc5563e7711757b56e6a7cebc4e9cc80aa888b89d  Patch-v0.9.67/Audit/coastal69/patch-axis-return-audit.json
+d7cd68ca12e80d2672d3d00137d0ff66b4be6b21ea1b171a1e1378706ce3b605  Patch-v0.9.67/Audit/coastal69/patch-launch-stock-audit.json
+6c1b40e37975f9475222c1ce8bae5e6dc21a7eda69ee4667c1c3504dc2c79aa4  Patch-v0.9.67/Audit/coastal69/patch-minimum-replay-audit.json
+bbaea35aee6c7a7777bd97d0508d8270d1351dc5b4bfbb7ce0b55c3d49342a3f  Patch-v0.9.67/Audit/coastal69/patch-native-landing.json
+c019768f5ad9775063b91a34793301476896e2c48ec408e42606151210337401  Patch-v0.9.67/Audit/coastal69/patch-order-audit.json
+c80a615f400b6a48e76a38c1a0dd842dac601cb8436f0c68026dc24a18c20598  Patch-v0.9.67/Audit/coastal69/patch-port-return-audit.json
+ceb3483488070af50409b9ac4e60b36222fd1df602951ff2121e5f49fe24db6f  Patch-v0.9.67/Audit/coastal69/plain-launch-stock-audit.json
+1ece353330dc5e230ec8b58e8c11a8d881f215857ddb707b49b6b94f4f091083  Patch-v0.9.67/Audit/coastal69/plain-native-landing.json
+bb224655917c01c8ee06c4fc667049ac23338de31426f64c3fa7052e56b38b8e  Patch-v0.9.67/Audit/coastal69/plain-weekly-stock-audit.json
 2bd930e166a881fb51e4dbce990ec0ae6634f2f9be9196d7466d77bd9d0444cf  Patch-v0.9.67/Audit/historical-43F/AS-balance.json
 930bbf80b53e49ea5d4574b81f2eefd0de67c89abc125a2ef1667c88fa805264  Patch-v0.9.67/Audit/historical-43F/Assault-HQ.json
 1cbcaf8f4d2ac96e513e493a2df1d99fa8fd5daa80782ae6bcf1176f43d9284b  Patch-v0.9.67/Audit/historical-43F/Standard-balance.json
@@ -55,8 +71,8 @@ e02a1efde23738b95529395b1e5d8a824b1720b557087ceea2bf3c696fb9e6d3  Patch-v0.9.67/
 115c140c709407c113ceb81ba0500f83a7b1588def693b49054aa6f470f80580  Patch-v0.9.67/Audit/scope-rearmed-third-turn.json
 c9e5563a475b49a78653d07ac269990756bbcdbc06731f9343ca15e71316a8c5  Patch-v0.9.67/Audit/scope-reference.json
 eaa43a0b281b1973543e8e862005fd8ab41db09cb7886bd14ee92da7864cb4e7  Patch-v0.9.67/Audit/verification.json
-034ac58358a249e5450aef1e4bf1f1fa2bc632407a63fdaa6d1f0ead7e764bb8  Patch-v0.9.67/Dat/Scen/000 WITW+WITE v0.9.67 Patch.scn
-643dcb71f1bbd7aed59067588e2c41d366333a934491a4b78b018ec547c73139  Patch-v0.9.67/Dat/Scen/000 WITW+WITE v0.9.67 Patch.txt
+3ddc01cedd03c2f3f9bf696b49a83dc10d491e2e320bbab77b6d102b3a3a1baf  Patch-v0.9.67/Dat/Scen/000 WITW+WITE v0.9.67 Patch.scn
+4178b17109b30dfc36920589e557ce9282b17e18838bfa5c97ba1614198f5a09  Patch-v0.9.67/Dat/Scen/000 WITW+WITE v0.9.67 Patch.txt
 50cde1ecd4d7bd4e7219b87d18e5c9b2655602f1e3f0c504d16f8253a7a1036c  Patch-v0.9.67/Mods/WITW-WITE-v0.9.67/Runtime/Start.cmd
 7167635110df0a6dcedcdc4e472054c5d4647b29e13cfe61341d3c08759b7a23  Patch-v0.9.67/Mods/WITW-WITE-v0.9.67/Runtime/assault_hq_plus_one.py
 1c918c470be0d1f7bfd2053a54d9256907b21cf2891ed3b713e14f5c69fbd4f7  Patch-v0.9.67/Mods/WITW-WITE-v0.9.67/Runtime/attempt_records.py
@@ -174,12 +190,12 @@ fe704ff68e89392f7a09c164b5fd490eec21c0c5aba63e08025a1720038d0183  Patch-v0.9.67/
 3292ede7e604815e0e946e5c6a145c6386990c017b840efc6f306463f5783a3e  Patch-v0.9.67/Optional/Allied-Symbols/Dat/Art/Units/NN_Counter44x44.tga
 bb156b5542c35ccf70330accc536a8bd46bb922cd1e4155d6c9b1b54f56e25c2  Patch-v0.9.67/Optional/Allied-Symbols/Dat/Art/Units/NN_Counter76x76.tga
 180ddbbc9b19722e4ff03f9f8932c3c78beebc1a69aa2bed802e59732a56a8ee  Patch-v0.9.67/Optional/Allied-Symbols/Dat/Art/Units/NN_Counter9x9.tga
-ab550d3f6ec6863e28ed29a066573128aaefd28b2c04bcd4cb9bb669aaf15195  Patch-v0.9.67/Optional/Allied-Symbols/Dat/Scen/000 WITW+WITE v0.9.67 Patch AS.scn
-643dcb71f1bbd7aed59067588e2c41d366333a934491a4b78b018ec547c73139  Patch-v0.9.67/Optional/Allied-Symbols/Dat/Scen/000 WITW+WITE v0.9.67 Patch AS.txt
-a9197bdb9540f53cc18b54618b533602b440d4cbe819d9a1712183c21c15aeac  Patch-v0.9.67/README.md
-814200b888a864eb3a7cd4cd58aac6808420d585270232cd4877c651d6ae501b  Patch-v0.9.67/SHA256SUMS.txt
+fbb99d0de321c34fa18d1c8d8b6ad2f075a2b97d80e1c55d240cd670408ae5e1  Patch-v0.9.67/Optional/Allied-Symbols/Dat/Scen/000 WITW+WITE v0.9.67 Patch AS.scn
+4178b17109b30dfc36920589e557ce9282b17e18838bfa5c97ba1614198f5a09  Patch-v0.9.67/Optional/Allied-Symbols/Dat/Scen/000 WITW+WITE v0.9.67 Patch AS.txt
+9a550f62ac61fc45333bf9ba448052528b0c075d8f35ef63df0b47bdd12d38af  Patch-v0.9.67/README.md
+fc7c9a29538abd6654c5508bee42539b102729a235ac72ce8d5adf1251084d5a  Patch-v0.9.67/SHA256SUMS.txt
 4d7c27098fd67bc74a816f492217d16b21357feb76376a482a9645c383fd7b2a  Patch-v0.9.67/Start-WITW-WITE-Patch.cmd
-85febba6fe6af18d46271b82e81013d5d6edd22f5fbe1f7d018baca896a24e6b  README.md
+f34b5c4f830764381a6791987f5740ad0675908cbfa05a12840f372b72517cd4  README.md
 07e4a04c64f0d0e30993b74ad0e99807db1ff7897257c0de7596e8aec4c2c5fe  data/airborne-formations.json
 6089f79f591fbc93d53acdf98728d70ae52395a1e82c119bbe03674da46b6452  data/arrival-air-groups.json
 c9d3fe3986ab6101cfbcf034055d37c238baa544cc57700e65bac7d99ea2e229  data/axis-reserve-releases.json
@@ -220,12 +236,29 @@ edba0273be1cabdfd617338683e8ab1ce9a6f9fa5c301f755949171def60cc7c  data/v0.9.64/n
 18d86bc285ca55b99d6213e91bc3db23eca463c9fbaea557465f3722a6176111  data/v0.9.66/build-check.json
 31cf84e21b83c2e2aaa88bae819b25e825b64df64f56a1dd7327b2839434dfdf  data/v0.9.66/native-sealift-check.json
 e359bd19258eead65c1cb13bb1dcf72b8558b1a69c7d554f2e01b8f86790298d  data/v0.9.68/pilot-calibration.json
+65a0e7a0c69691f3452636b1a3aa66a4452e07382d224fc1203eda827e52eef9  data/v0.9.69/README.md
+ef5d7939a3e800276ffb03d06e6f6845f0393a0c044b00aed7c86b3ba8f703c7  data/v0.9.69/coastal-changes.json
+fcede746cba685cfcc46e8ad491f8952688f467df2432a40592360db999699b6  data/v0.9.69/four-edition-final-scope.json
+9159837ae99b928ea4270f3919243151c06d7a711a80193c45ed2e5f851954bb  data/v0.9.69/minimum-observer-selftest.json
+b899904b6ca99d0f7dee34ba0e5bea8fc213086c3723050298881ec0ba5391c4  data/v0.9.69/native-account-arithmetic.json
+33634705e81b38c904b22e6fd9d126220f47dc8f1cfdb03170cd234982e81db2  data/v0.9.69/native-excess-stores.json
+b6f74edee39230248e4b5e6038b9a8acdeecd3bc45c214434d0b019dfd81ebc0  data/v0.9.69/native-minimum-observation.json
+43ad1023febee8800fcda53cc5563e7711757b56e6a7cebc4e9cc80aa888b89d  data/v0.9.69/patch-axis-return-audit.json
+d7cd68ca12e80d2672d3d00137d0ff66b4be6b21ea1b171a1e1378706ce3b605  data/v0.9.69/patch-launch-stock-audit.json
+6c1b40e37975f9475222c1ce8bae5e6dc21a7eda69ee4667c1c3504dc2c79aa4  data/v0.9.69/patch-minimum-replay-audit.json
+bbaea35aee6c7a7777bd97d0508d8270d1351dc5b4bfbb7ce0b55c3d49342a3f  data/v0.9.69/patch-native-landing.json
+c019768f5ad9775063b91a34793301476896e2c48ec408e42606151210337401  data/v0.9.69/patch-order-audit.json
+c80a615f400b6a48e76a38c1a0dd842dac601cb8436f0c68026dc24a18c20598  data/v0.9.69/patch-port-return-audit.json
+ceb3483488070af50409b9ac4e60b36222fd1df602951ff2121e5f49fe24db6f  data/v0.9.69/plain-launch-stock-audit.json
+1ece353330dc5e230ec8b58e8c11a8d881f215857ddb707b49b6b94f4f091083  data/v0.9.69/plain-native-landing.json
+bb224655917c01c8ee06c4fc667049ac23338de31426f64c3fa7052e56b38b8e  data/v0.9.69/plain-weekly-stock-audit.json
+1a282657ddbfae353036a966c19e7972025316c968844833b317e024391b62f1  data/v0.9.69/release-scenarios.json
 64f2d9d7b300348b23789d8b75cc84bc092c121113efe76f5cf37af1d4f7e5fc  data/verification.json
 2ad936bceabbdd8f125589f935b79e4ac01aed8ecf469d6a16deb8a724700a36  data/victory-points.json
 0173bc3b6e368ceb11172fc8a295113b3c22a0535666f1faf2723f30d0c305cd  docs/images/axis-reserve-11ss-v055.png
-88bc02bec21e41e3eff1010ad90348c2620b7075183d68d6d51c6db6761edc70  docs/nonpatch-install.zh-CN.md
+786acdd3a83c0d4a955c0fb852792b4a69db1de42987c056047a86d659411b37  docs/nonpatch-install.zh-CN.md
 ae710251627b4a64fde322cd468d165c0df0dd89b3c9028df53a2665cba1397f  docs/v0.9.62-历史核对与实测.md
-d9789216b00cc5c8456e92fb8eb3806b75fcaad9c5719efb11750a525f7c250c  docs/剧本介绍.zh-CN.md
+7d2d025a59e4163d437737e161ca23cf8d2e8e896102d9a3e67e46cf79792fe7  docs/剧本介绍.zh-CN.md
 f224ae8b21fa9d5be078a4d7b10855864872f38f42d944fe326a68cd9b2dc0f7  docs/哈士奇合并检查.zh-CN.md
 de15a4b9a62ba2561c00105e3e6ae74b4d2062ce821d68b3febb58030e7d0f84  docs/德国预备队解锁日程.zh-CN.md
 9af796e21cfac53ec7e3be3b865bd4f7dacf789096419e48ba1e2e11886a1dd9  docs/盟军增援核对.zh-CN.md
