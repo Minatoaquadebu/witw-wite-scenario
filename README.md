@@ -1,5 +1,15 @@
 # WITW+WITE 社区剧本修复版
 
+[下载非补丁版 v0.9.69.1](https://github.com/Minatoaquadebu/witw-wite-scenario/releases/tag/v0.9.69.1) · [下载补丁版 v0.9.67.4](https://github.com/Minatoaquadebu/witw-wite-scenario/releases/tag/v0.9.67.4)
+
+## 东线德苏编制与开局兵力
+
+以游戏自带的 `1943 Campaign.scn` 为基准，逐单位对照东线德军、苏军的编制表、最大 TOE、开局地面兵员装备和单位车辆。每个版本修正德军 256 条、苏军 1,384 条部队记录，以及 4 张编制表。
+
+苏军第 21、第 23 步兵军各按原版对应三个步兵师合计开局兵员装备。剧本自设部队沿用原有编组，黑海两栖司令部随队船只沿用本剧本的海运设置。普通图标和盟军符号版同时更新。
+
+从新开战役起生效。此次做了源数据比对，按要求跳过改后验收和实机测试。
+
 用于 **Gary Grigsby’s War in the East 2** 的东线＋西线社区剧本。基于原社区版本 **WITW+WITE v0.9** 继续修复，非补丁版为 **v0.9.69**，另提供 **v0.9.67 Patch 国籍／卡车补丁版**。
 
 这是仍有已知限制的测试版本，当前适合优先尝试双方手动控制。西线 AI 尚未修好，不应把本版本视为已完成的双方 AI 战役。
@@ -20,7 +30,7 @@ D盘普通版两版均实际新开、六支舰队起航、八支部队登陆六�
 
 补丁包更新至 **v0.9.67.3**，合入本次海岸与返船修复；运行器继续使用已验证的v0.9.67.2代码，原有启动修复保留。剧本名与存档目录名不变，本次SCN修复需新开战役。
 
-[下载 v0.9.67.3 补丁包](https://github.com/Minatoaquadebu/witw-wite-scenario/releases/tag/v0.9.67.3) · [完整安装和存档说明](Patch-v0.9.67/README.md)
+[下载当前补丁包 v0.9.67.4](https://github.com/Minatoaquadebu/witw-wite-scenario/releases/tag/v0.9.67.4) · [完整安装和存档说明](Patch-v0.9.67/README.md)
 
 从 v0.9.65 的 43F 分支继续，保留西方本国国籍、国家 HQ、铁路建设部队、冻结／解冻和已校准的资源、装备、人力及空军数据，合入已验收的德军海运修复。同盟突击 HQ 名额在 1943 年加至 4、1944／1945 年加至 5。
 
@@ -44,7 +54,7 @@ D盘普通版两版均实际新开、六支舰队起航、八支部队登陆六�
 
 ## v0.9.69 非补丁版下载与安装
 
-1. 从[发布页下载 WITW-WITE-v0.9.69.zip](https://github.com/Minatoaquadebu/witw-wite-scenario/releases/tag/v0.9.69) 并解压。
+1. 从[发布页下载 WITW-WITE-v0.9.69.1.zip](https://github.com/Minatoaquadebu/witw-wite-scenario/releases/tag/v0.9.69.1) 并解压。
 2. 将压缩包中的 `Dat/Scen` 文件夹内的 `.scn` 和同名 `.txt` **一起复制**到你的 **War in the East 2 安装目录下的 `Dat/Scen` 文件夹**。
 3. 在游戏的新游戏剧本列表中选择 **WITW+WITE v0.9.69**。同名 `.txt` 为选择剧本时读取的介绍；为沿用原版的文本显示方式，游戏内介绍采用英文，另附[中文剧本介绍](docs/剧本介绍.zh-CN.md)。
 

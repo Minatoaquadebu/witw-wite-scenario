@@ -45,7 +45,7 @@ e02a1efde23738b95529395b1e5d8a824b1720b557087ceea2bf3c696fb9e6d3  Audit/retry-na
 115c140c709407c113ceb81ba0500f83a7b1588def693b49054aa6f470f80580  Audit/scope-rearmed-third-turn.json
 c9e5563a475b49a78653d07ac269990756bbcdbc06731f9343ca15e71316a8c5  Audit/scope-reference.json
 eaa43a0b281b1973543e8e862005fd8ab41db09cb7886bd14ee92da7864cb4e7  Audit/verification.json
-3ddc01cedd03c2f3f9bf696b49a83dc10d491e2e320bbab77b6d102b3a3a1baf  Dat/Scen/000 WITW+WITE v0.9.67 Patch.scn
+8b863ca5f23d0804e2e01e0cad41cbb162e955fb618fdb8fa86fb73d0b7835df  Dat/Scen/000 WITW+WITE v0.9.67 Patch.scn
 4178b17109b30dfc36920589e557ce9282b17e18838bfa5c97ba1614198f5a09  Dat/Scen/000 WITW+WITE v0.9.67 Patch.txt
 50cde1ecd4d7bd4e7219b87d18e5c9b2655602f1e3f0c504d16f8253a7a1036c  Mods/WITW-WITE-v0.9.67/Runtime/Start.cmd
 7167635110df0a6dcedcdc4e472054c5d4647b29e13cfe61341d3c08759b7a23  Mods/WITW-WITE-v0.9.67/Runtime/assault_hq_plus_one.py
@@ -164,7 +164,7 @@ fe704ff68e89392f7a09c164b5fd490eec21c0c5aba63e08025a1720038d0183  Optional/Allie
 3292ede7e604815e0e946e5c6a145c6386990c017b840efc6f306463f5783a3e  Optional/Allied-Symbols/Dat/Art/Units/NN_Counter44x44.tga
 bb156b5542c35ccf70330accc536a8bd46bb922cd1e4155d6c9b1b54f56e25c2  Optional/Allied-Symbols/Dat/Art/Units/NN_Counter76x76.tga
 180ddbbc9b19722e4ff03f9f8932c3c78beebc1a69aa2bed802e59732a56a8ee  Optional/Allied-Symbols/Dat/Art/Units/NN_Counter9x9.tga
-fbb99d0de321c34fa18d1c8d8b6ad2f075a2b97d80e1c55d240cd670408ae5e1  Optional/Allied-Symbols/Dat/Scen/000 WITW+WITE v0.9.67 Patch AS.scn
+b9f00ea30cc9c6046f7f0c896050b53cd63a04e56e800d5e1818a8c944736a54  Optional/Allied-Symbols/Dat/Scen/000 WITW+WITE v0.9.67 Patch AS.scn
 4178b17109b30dfc36920589e557ce9282b17e18838bfa5c97ba1614198f5a09  Optional/Allied-Symbols/Dat/Scen/000 WITW+WITE v0.9.67 Patch AS.txt
-9a550f62ac61fc45333bf9ba448052528b0c075d8f35ef63df0b47bdd12d38af  README.md
+e089d3f9f5906a094e176ca4c5c53384758767a8f2faeb598fe0a612946d89f0  README.md
 4d7c27098fd67bc74a816f492217d16b21357feb76376a482a9645c383fd7b2a  Start-WITW-WITE-Patch.cmd
