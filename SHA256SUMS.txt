@@ -1,8 +1,6 @@
 085f213178e2665348074d84e4196d6635bb4f1cf7353b6f21b5864fb33999d5  .gitattributes
 5a73ca9cd59e2c78b8bc27ff15750c87bb3f080256e69872cd425fb11403eee9  .gitignore
 cd29832376d5904f94fe0893402ce6030d5d98c649eeeac4460f9eb4f6f0fe07  CHANGELOG.md
-2958788a8eb5531a3c6998e01a2df5b0c46685a5b5adb75f85bdba93e6afe17f  Dat/Scen/WITW+WITE v0.9.52.scn
-2f8eb4c67c627492c3d961b2a05f19edfe34d48e56614268309b35740e27a5ad  Dat/Scen/WITW+WITE v0.9.52.txt
 e5730125dcc9a38c2ebec3464f61913f9c196a4d7cf6f9e8f4c9ea42bb8c1ba2  Dat/Scen/WITW+WITE v0.9.69.scn
 73cb16d0180aed29c10b3ae25d699b6667ef5d6d8832ca62c1955cff9644d27e  Dat/Scen/WITW+WITE v0.9.69.txt
 9dbc669bbb7f07f7a0f8a784b71e7b9b59514f2ac3e082689b8ed72370a61503  Optional/Allied-Symbols/Dat/Art/Units/Counter18x18.tga
@@ -17,8 +15,6 @@ fe704ff68e89392f7a09c164b5fd490eec21c0c5aba63e08025a1720038d0183  Optional/Allie
 3292ede7e604815e0e946e5c6a145c6386990c017b840efc6f306463f5783a3e  Optional/Allied-Symbols/Dat/Art/Units/NN_Counter44x44.tga
 bb156b5542c35ccf70330accc536a8bd46bb922cd1e4155d6c9b1b54f56e25c2  Optional/Allied-Symbols/Dat/Art/Units/NN_Counter76x76.tga
 180ddbbc9b19722e4ff03f9f8932c3c78beebc1a69aa2bed802e59732a56a8ee  Optional/Allied-Symbols/Dat/Art/Units/NN_Counter9x9.tga
-12283a8fbf65854084cee753415c84307aae347460a3f660bca269b940c904c9  Optional/Allied-Symbols/Dat/Scen/WITW+WITE v0.9.52 Allied Symbols.scn
-b2d0dff20c135ce6fb97ba0a8a9cd5c0292f1da71ee0e480cb71b9dabc975426  Optional/Allied-Symbols/Dat/Scen/WITW+WITE v0.9.52 Allied Symbols.txt
 6c97baec7c759dd3236d5f1d8c57a4ff9ec0120049a3a23ba7cc1790d9292956  Optional/Allied-Symbols/Dat/Scen/WITW+WITE v0.9.69 Allied Symbols.scn
 acd68457e2c1aa62c5a4db744e023afb913a57056249081bdd0d1ea165ee1398  Optional/Allied-Symbols/Dat/Scen/WITW+WITE v0.9.69 Allied Symbols.txt
 a734c067e3ab9bf72485efe7a3194b75a0112f686bac60d984ea6ce5052b8aa5  Optional/Allied-Symbols/README.zh-CN.md
