@@ -1,5 +1,7 @@
 # WITW+WITE v0.9.69 非补丁版（发行包 v0.9.69.2）
 
+[English installation guide](https://github.com/Minatoaquadebu/witw-wite-scenario/blob/main/README.en.md#install-the-scenario-only-edition)
+
 ## 拉多加湖船池
 
 拉多加湖苏军船池（账户 12）按游戏自带的 1943 剧本恢复开局船数：5 艘可用运兵船、20 艘可用货船。地中海和大西洋的盟军、德军船数及待返船数均沿用上一版。普通图标和盟军符号版均从新开战役起生效。

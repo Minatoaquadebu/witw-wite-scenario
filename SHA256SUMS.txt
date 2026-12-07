@@ -188,10 +188,11 @@ bb156b5542c35ccf70330accc536a8bd46bb922cd1e4155d6c9b1b54f56e25c2  Patch-v0.9.67/
 180ddbbc9b19722e4ff03f9f8932c3c78beebc1a69aa2bed802e59732a56a8ee  Patch-v0.9.67/Optional/Allied-Symbols/Dat/Art/Units/NN_Counter9x9.tga
 fde1d20233cff2a2ab1371327bac3e06712f12bc4efa290e217b1f10d7775a12  Patch-v0.9.67/Optional/Allied-Symbols/Dat/Scen/000 WITW+WITE v0.9.67 Patch AS.scn
 4178b17109b30dfc36920589e557ce9282b17e18838bfa5c97ba1614198f5a09  Patch-v0.9.67/Optional/Allied-Symbols/Dat/Scen/000 WITW+WITE v0.9.67 Patch AS.txt
-44c7be7f2f45c72952398081a02fc6cd5c1331e8ba8b03d72d8e228b0b791088  Patch-v0.9.67/README.md
-6fbb001ab91f36e849749d482118793d426e223ae804e507aa17acf65450e4c3  Patch-v0.9.67/SHA256SUMS.txt
+ec1d85941113f1b23926cff034ad60eb2e762bbaa9cdab85742c8f3bee78e2a5  Patch-v0.9.67/README.md
+f1979eaf57647d86ea3fe5831f3a4530d6883bf2c283ca3a905b838d6d484654  Patch-v0.9.67/SHA256SUMS.txt
 4d7c27098fd67bc74a816f492217d16b21357feb76376a482a9645c383fd7b2a  Patch-v0.9.67/Start-WITW-WITE-Patch.cmd
-cad9ba5d6f2374b4a0bd112cb9f14d934a49b440a71b62f91670ab0a3d9f6477  README.md
+240dd9fce58f9ba9e0253d75a8f6697be3c5296d8de2901549abe313c281058e  README.en.md
+ef9cf6d2fa864ac1f6167626a1d01f42478ae75427e3de72049535a564d1f9aa  README.md
 07e4a04c64f0d0e30993b74ad0e99807db1ff7897257c0de7596e8aec4c2c5fe  data/airborne-formations.json
 6089f79f591fbc93d53acdf98728d70ae52395a1e82c119bbe03674da46b6452  data/arrival-air-groups.json
 c9d3fe3986ab6101cfbcf034055d37c238baa544cc57700e65bac7d99ea2e229  data/axis-reserve-releases.json
@@ -252,7 +253,7 @@ bb224655917c01c8ee06c4fc667049ac23338de31426f64c3fa7052e56b38b8e  data/v0.9.69/p
 64f2d9d7b300348b23789d8b75cc84bc092c121113efe76f5cf37af1d4f7e5fc  data/verification.json
 2ad936bceabbdd8f125589f935b79e4ac01aed8ecf469d6a16deb8a724700a36  data/victory-points.json
 0173bc3b6e368ceb11172fc8a295113b3c22a0535666f1faf2723f30d0c305cd  docs/images/axis-reserve-11ss-v055.png
-fed2766fae09b9a20e755778abe96e41eed03a46ac357fe9adb9d40faa1a0bdf  docs/nonpatch-install.zh-CN.md
+c02e6d806c2d002132eeace130983d82bbe537eb9534bfd6dd37019acffec674  docs/nonpatch-install.zh-CN.md
 ae710251627b4a64fde322cd468d165c0df0dd89b3c9028df53a2665cba1397f  docs/v0.9.62-历史核对与实测.md
 7d2d025a59e4163d437737e161ca23cf8d2e8e896102d9a3e67e46cf79792fe7  docs/剧本介绍.zh-CN.md
 f224ae8b21fa9d5be078a4d7b10855864872f38f42d944fe326a68cd9b2dc0f7  docs/哈士奇合并检查.zh-CN.md

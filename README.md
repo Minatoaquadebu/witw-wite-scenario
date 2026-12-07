@@ -1,5 +1,7 @@
 # WITW+WITE 社区剧本修复版
 
+[English — downloads, installation and saves](README.en.md)
+
 [下载非补丁版 v0.9.69.2](https://github.com/Minatoaquadebu/witw-wite-scenario/releases/tag/v0.9.69.2) · [下载补丁版 v0.9.67.5](https://github.com/Minatoaquadebu/witw-wite-scenario/releases/tag/v0.9.67.5)
 
 ## 拉多加湖船池

@@ -166,5 +166,5 @@ bb156b5542c35ccf70330accc536a8bd46bb922cd1e4155d6c9b1b54f56e25c2  Optional/Allie
 180ddbbc9b19722e4ff03f9f8932c3c78beebc1a69aa2bed802e59732a56a8ee  Optional/Allied-Symbols/Dat/Art/Units/NN_Counter9x9.tga
 fde1d20233cff2a2ab1371327bac3e06712f12bc4efa290e217b1f10d7775a12  Optional/Allied-Symbols/Dat/Scen/000 WITW+WITE v0.9.67 Patch AS.scn
 4178b17109b30dfc36920589e557ce9282b17e18838bfa5c97ba1614198f5a09  Optional/Allied-Symbols/Dat/Scen/000 WITW+WITE v0.9.67 Patch AS.txt
-44c7be7f2f45c72952398081a02fc6cd5c1331e8ba8b03d72d8e228b0b791088  README.md
+ec1d85941113f1b23926cff034ad60eb2e762bbaa9cdab85742c8f3bee78e2a5  README.md
 4d7c27098fd67bc74a816f492217d16b21357feb76376a482a9645c383fd7b2a  Start-WITW-WITE-Patch.cmd
