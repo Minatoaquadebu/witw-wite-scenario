@@ -1,6 +1,6 @@
 # WITW+WITE · 1943 campaign for War in the East 2
 
-[简体中文](README.md) · [Scenario-only download (v0.9.69.2)](https://github.com/Minatoaquadebu/witw-wite-scenario/releases/tag/v0.9.69.2) · [Runtime patch download (v0.9.67.5)](https://github.com/Minatoaquadebu/witw-wite-scenario/releases/tag/v0.9.67.5)
+[简体中文](README.md) · [Scenario-only download (v0.9.69.3)](https://github.com/Minatoaquadebu/witw-wite-scenario/releases/tag/v0.9.69.3) · [Runtime patch download (v0.9.67.6)](https://github.com/Minatoaquadebu/witw-wite-scenario/releases/tag/v0.9.67.6)
 
 The campaign opens on 3 July 1943, with the German offensive at Kursk and the Allied landings in Sicily ahead. One player commands the Axis. The other commands the Soviet and Western Allied forces on the same map. The campaign runs for up to 106 turns into July 1945. Human control of both sides is recommended. Western Allied AI operations and full-campaign balance still need testing.
 
@@ -8,10 +8,14 @@ This is an unofficial continuation of **yyuegu’s WITW+WITE v0.9** for *Gary Gr
 
 ## Choose an edition
 
-- **Scenario-only · v0.9.69.2.** Choose this for a campaign you can run directly from the game. Western Allied units use the scenario’s Soviet-side nationality settings. The Allies share their truck pool and receive trained pilot replacements at 250% of the base rate. [Installation](#install-the-scenario-only-edition)
-- **Runtime patch · v0.9.67.5.** Choose this for Western units with their own nationalities and headquarters, separate Soviet and Western truck pools, and one additional Allied assault HQ slot. The Allied trained-pilot replacement rate is 100%. A controller runs alongside the game and keeps the truck records needed to resume a save. [Installation and play](#install-the-runtime-patch)
+- **Scenario-only · v0.9.69.3.** Choose this for a campaign you can run directly from the game. Western Allied units use the scenario’s Soviet-side nationality settings. The Allies share their truck pool and receive trained pilot replacements at 250% of the base rate. [Installation](#install-the-scenario-only-edition)
+- **Runtime patch · v0.9.67.6.** Choose this for Western units with their own nationalities and headquarters, separate Soviet and Western truck pools, and one additional Allied assault HQ slot. The Allied trained-pilot replacement rate is 100%. A controller runs alongside the game and keeps the truck records needed to resume a save. [Installation and play](#install-the-runtime-patch)
 
 ## Changes in the current downloads
+
+The Axis receives **55 administrative points (AP) per turn**. The Soviets and Western Allies share **45 AP per turn**. Each side gains 20 more AP per turn than in the previous release. The Axis starts with 50 AP and the Allies with 32. Start a new campaign with either counter set to use the new rates.
+
+## Shipping and earlier fixes
 
 Lake Ladoga starts with **5 Soviet troop ships and 20 cargo ships** available, matching the stock 1943 campaign. The Mediterranean and Atlantic draw from each side’s **Baltic** shipping pool. A ship shown there counts once across those waters. The Ladoga update changes only the two opening stock figures in Soviet account 12. Start a new campaign to use the updated scenario data. An existing save carries its own fleet balances.
 
@@ -19,14 +23,14 @@ Both downloads include the earlier Eastern Front corrections to German and Sovie
 
 ## Install the scenario-only edition
 
-1. Download **WITW-WITE-v0.9.69.2.zip** under **Assets** on the scenario-only release page and extract it.
+1. Download **WITW-WITE-v0.9.69.3.zip** under **Assets** on the scenario-only release page and extract it.
 2. Copy the `.scn` file **and its matching `.txt`** from `Dat/Scen/` in the ZIP to `Dat/Scen/` in your WiTE2 installation. The game displays the English text when you select the scenario.
 3. Start WiTE2, open **Pick Scenario** and select **WITW+WITE v0.9.69**. The shorter version number is the name used in the game.
 
 ## Install the runtime patch
 
 1. On Windows, install WiTE2 **1.05.02**, 64-bit Python and NumPy. The tested versions were Python 3.11.5 and NumPy 1.24.3. Capstone is included. Run Python and the game with the same Windows privileges. The controller checks the game executable’s SHA-256 against `b1a81ff9e195c15518d867dcec48c8c07b319af294966640b174b9569e00ba61`.
-2. Download **WITW-WITE-v0.9.67.5-Patch.zip** under **Assets** on the patch release page. Extract it and merge its `Dat` and `Mods` folders into the game installation.
+2. Download **WITW-WITE-v0.9.67.6-Patch.zip** under **Assets** on the patch release page. Extract it and merge its `Dat` and `Mods` folders into the game installation.
 3. Start the game and leave it at the main menu. Run `Mods/WITW-WITE-v0.9.67/Runtime/Start.cmd` from the game installation. Choose **1** for a new campaign and keep the console open.
 4. In **Pick Scenario**, select **000 WITW+WITE v0.9.67 Patch**. Keep the default campaign folder name. Before issuing orders or ending the air phase, save the opening as `a.sav`. Wait for **AP external city ledger ACTIVE** before playing. Seeing `effective: false` at the main menu is normal.
 5. After each Allied logistics phase, wait for **External repair claims settled** and then **ACTIVE** for the next turn. To quit, save while the controller is idle and exit the game.

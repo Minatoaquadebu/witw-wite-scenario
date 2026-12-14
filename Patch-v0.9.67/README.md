@@ -1,6 +1,10 @@
-# WITW+WITE v0.9.67 Patch（发行包 v0.9.67.5）
+# WITW+WITE v0.9.67 Patch（发行包 v0.9.67.6）
 
 [English patch guide](https://github.com/Minatoaquadebu/witw-wite-scenario/blob/main/README.en.md#install-the-runtime-patch) · [Transferring a save](https://github.com/Minatoaquadebu/witw-wite-scenario/blob/main/README.en.md#resume-or-transfer-a-patch-campaign)
+
+## 每回合行政点
+
+每回合基础行政点（AP）调整为轴心国 **55 点**、苏军和西方盟军合计 **45 点**。与上次发布的 35／25 相比，双方每回合各增加 20 点。开局余额为轴心国 50 点、苏盟 32 点。普通图标和盟军符号版均需新开战役才能使用新额度。
 
 ## 拉多加湖船池
 

@@ -1,3 +1,5 @@
+Administrative points per turn: Axis 55, Allies 45 (shared by Soviet and Western Allied forces). Starting AP: Axis 50, Allies 32. New campaigns only.
+
 v0.9.69 COASTAL FIX: Husky landing beaches and equivalent Western coasts now use the correct coastal sea area. Existing naval transport grouping and both sides' ship stocks are preserved. Western amphibious HQ ship ceilings prevent active vessels being returned as excess equipment. Actual vessels are not increased; HQ TOE display changes. Native Ladoga minimum fleet additions are retained. New campaigns only.
 
 v0.9.69 PILOT REPLACEMENT CALIBRATION: Allied shared trained-pilot replacement multiplier is 250% (was 100%). Soviet and Western air units share this pool. Opening trained pool remains 2,000. Historical loss / scenario force-size estimate, not exact historical deliveries. No EXE patch. New campaigns only.

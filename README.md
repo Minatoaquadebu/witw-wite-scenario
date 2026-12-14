@@ -2,7 +2,11 @@
 
 [English — downloads, installation and saves](README.en.md)
 
-[下载非补丁版 v0.9.69.2](https://github.com/Minatoaquadebu/witw-wite-scenario/releases/tag/v0.9.69.2) · [下载补丁版 v0.9.67.5](https://github.com/Minatoaquadebu/witw-wite-scenario/releases/tag/v0.9.67.5)
+[下载非补丁版 v0.9.69.3](https://github.com/Minatoaquadebu/witw-wite-scenario/releases/tag/v0.9.69.3) · [下载补丁版 v0.9.67.6](https://github.com/Minatoaquadebu/witw-wite-scenario/releases/tag/v0.9.67.6)
+
+## 每回合行政点
+
+每回合基础行政点（AP）调整为轴心国 **55 点**、苏军和西方盟军合计 **45 点**。与上次发布的 35／25 相比，双方每回合各增加 20 点。开局余额为轴心国 50 点、苏盟 32 点。普通图标和盟军符号版均需新开战役才能使用新额度。
 
 ## 拉多加湖船池
 
@@ -36,7 +40,7 @@ D盘普通版两版均实际新开、六支舰队起航、八支部队登陆六�
 
 补丁包更新至 **v0.9.67.3**，合入本次海岸与返船修复；运行器继续使用已验证的v0.9.67.2代码，原有启动修复保留。剧本名与存档目录名不变，本次SCN修复需新开战役。
 
-[下载当前补丁包 v0.9.67.5](https://github.com/Minatoaquadebu/witw-wite-scenario/releases/tag/v0.9.67.5) · [完整安装和存档说明](Patch-v0.9.67/README.md)
+[下载当前补丁包 v0.9.67.6](https://github.com/Minatoaquadebu/witw-wite-scenario/releases/tag/v0.9.67.6) · [完整安装和存档说明](Patch-v0.9.67/README.md)
 
 从 v0.9.65 的 43F 分支继续，保留西方本国国籍、国家 HQ、铁路建设部队、冻结／解冻和已校准的资源、装备、人力及空军数据，合入已验收的德军海运修复。同盟突击 HQ 名额在 1943 年加至 4、1944／1945 年加至 5。
 
@@ -60,7 +64,7 @@ D盘普通版两版均实际新开、六支舰队起航、八支部队登陆六�
 
 ## v0.9.69 非补丁版下载与安装
 
-1. 从[发布页下载 WITW-WITE-v0.9.69.2.zip](https://github.com/Minatoaquadebu/witw-wite-scenario/releases/tag/v0.9.69.2) 并解压。
+1. 从[发布页下载 WITW-WITE-v0.9.69.3.zip](https://github.com/Minatoaquadebu/witw-wite-scenario/releases/tag/v0.9.69.3) 并解压。
 2. 将压缩包中的 `Dat/Scen` 文件夹内的 `.scn` 和同名 `.txt` **一起复制**到你的 **War in the East 2 安装目录下的 `Dat/Scen` 文件夹**。
 3. 在游戏的新游戏剧本列表中选择 **WITW+WITE v0.9.69**。同名 `.txt` 为选择剧本时读取的介绍；为沿用原版的文本显示方式，游戏内介绍采用英文，另附[中文剧本介绍](docs/剧本介绍.zh-CN.md)。
 

@@ -1,6 +1,10 @@
-# WITW+WITE v0.9.69 非补丁版（发行包 v0.9.69.2）
+# WITW+WITE v0.9.69 非补丁版（发行包 v0.9.69.3）
 
 [English installation guide](https://github.com/Minatoaquadebu/witw-wite-scenario/blob/main/README.en.md#install-the-scenario-only-edition)
+
+## 每回合行政点
+
+每回合基础行政点（AP）调整为轴心国 **55 点**、苏军和西方盟军合计 **45 点**。与上次发布的 35／25 相比，双方每回合各增加 20 点。开局余额为轴心国 50 点、苏盟 32 点。普通图标和盟军符号版均需新开战役才能使用新额度。
 
 ## 拉多加湖船池
 
@@ -16,7 +20,7 @@
 
 适用于 WiTE2 1.05.02，不需要运行时补丁。将 Dat/Scen 内的 SCN 和同名 TXT 一起复制到游戏安装目录，新开 WITW+WITE v0.9.69。可选盟军符号版另按 Optional/Allied-Symbols/README.zh-CN.md 安装。
 
-保留旧剧本及玩家存档。本更新不自动修改旧档。补丁版另见 v0.9.67.5 发布。原 v0.9.66 德军海运修复继续保留。
+保留旧剧本及玩家存档。本更新不自动修改旧档。补丁版另见 v0.9.67.6 发布。原 v0.9.66 德军海运修复继续保留。
 
 ## v0.9.69／v0.9.67.3 海岸登陆与返船修复
 
