@@ -2,11 +2,17 @@
 
 [English — downloads, installation and saves](README.en.md)
 
-[下载非补丁版 v0.9.69.3](https://github.com/Minatoaquadebu/witw-wite-scenario/releases/tag/v0.9.69.3) · [下载补丁版 v0.9.67.6](https://github.com/Minatoaquadebu/witw-wite-scenario/releases/tag/v0.9.67.6)
+[下载非补丁版 v0.9.69.4](https://github.com/Minatoaquadebu/witw-wite-scenario/releases/tag/v0.9.69.4) · [下载补丁版 v0.9.67.6](https://github.com/Minatoaquadebu/witw-wite-scenario/releases/tag/v0.9.67.6)
+
+## 西方盟军地面部队初始士气
+
+新开战役时，西方盟军地面部队的士气至少达到补丁版在 1943 年 7 月标准难度下的对应恢复目标。例如，美军步兵为 70、英军步兵为 80、加拿大步兵为 85，美军和英军空降部队分别为 75 和 85。原有士气较高的部队保留较高值，各兵种经验沿用原值。
+
+普通版和盟军符号版各提高 671 条记录的士气，包括陆军指挥部、工兵、铁路部队及后续增援。这是一次性调整。此后士气按非补丁版的规则变化，补员后仍可能低于上述数值。已有战役沿用存档内的士气。
 
 ## 每回合行政点
 
-每回合基础行政点（AP）调整为轴心国 **55 点**、苏军和西方盟军合计 **45 点**。与上次发布的 35／25 相比，双方每回合各增加 20 点。开局余额为轴心国 50 点、苏盟 32 点。普通图标和盟军符号版均需新开战役才能使用新额度。
+每回合基础行政点（AP）调整为轴心国 **55 点**、苏军和西方盟军合计 **45 点**。开局余额为轴心国 50 点、苏盟 32 点。普通图标和盟军符号版均需新开战役才能使用新额度。
 
 ## 拉多加湖船池
 
@@ -64,7 +70,7 @@ D盘普通版两版均实际新开、六支舰队起航、八支部队登陆六�
 
 ## v0.9.69 非补丁版下载与安装
 
-1. 从[发布页下载 WITW-WITE-v0.9.69.3.zip](https://github.com/Minatoaquadebu/witw-wite-scenario/releases/tag/v0.9.69.3) 并解压。
+1. 从[发布页下载 WITW-WITE-v0.9.69.4.zip](https://github.com/Minatoaquadebu/witw-wite-scenario/releases/tag/v0.9.69.4) 并解压。
 2. 将压缩包中的 `Dat/Scen` 文件夹内的 `.scn` 和同名 `.txt` **一起复制**到你的 **War in the East 2 安装目录下的 `Dat/Scen` 文件夹**。
 3. 在游戏的新游戏剧本列表中选择 **WITW+WITE v0.9.69**。同名 `.txt` 为选择剧本时读取的介绍；为沿用原版的文本显示方式，游戏内介绍采用英文，另附[中文剧本介绍](docs/剧本介绍.zh-CN.md)。
 

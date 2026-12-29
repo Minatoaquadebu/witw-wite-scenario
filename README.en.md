@@ -1,6 +1,6 @@
 # WITW+WITE · 1943 campaign for War in the East 2
 
-[简体中文](README.md) · [Scenario-only download (v0.9.69.3)](https://github.com/Minatoaquadebu/witw-wite-scenario/releases/tag/v0.9.69.3) · [Runtime patch download (v0.9.67.6)](https://github.com/Minatoaquadebu/witw-wite-scenario/releases/tag/v0.9.67.6)
+[简体中文](README.md) · [Scenario-only download (v0.9.69.4)](https://github.com/Minatoaquadebu/witw-wite-scenario/releases/tag/v0.9.69.4) · [Runtime patch download (v0.9.67.6)](https://github.com/Minatoaquadebu/witw-wite-scenario/releases/tag/v0.9.67.6)
 
 The campaign opens on 3 July 1943, with the German offensive at Kursk and the Allied landings in Sicily ahead. One player commands the Axis. The other commands the Soviet and Western Allied forces on the same map. The campaign runs for up to 106 turns into July 1945. Human control of both sides is recommended. Western Allied AI operations and full-campaign balance still need testing.
 
@@ -8,12 +8,18 @@ This is an unofficial continuation of **yyuegu’s WITW+WITE v0.9** for *Gary Gr
 
 ## Choose an edition
 
-- **Scenario-only · v0.9.69.3.** Choose this for a campaign you can run directly from the game. Western Allied units use the scenario’s Soviet-side nationality settings. The Allies share their truck pool and receive trained pilot replacements at 250% of the base rate. [Installation](#install-the-scenario-only-edition)
+- **Scenario-only · v0.9.69.4.** Choose this for a campaign you can run directly from the game. Western Allied units use the scenario’s Soviet-side nationality settings. The Allies share their truck pool and receive trained pilot replacements at 250% of the base rate. [Installation](#install-the-scenario-only-edition)
 - **Runtime patch · v0.9.67.6.** Choose this for Western units with their own nationalities and headquarters, separate Soviet and Western truck pools, and one additional Allied assault HQ slot. The Allied trained-pilot replacement rate is 100%. A controller runs alongside the game and keeps the truck records needed to resume a save. [Installation and play](#install-the-runtime-patch)
 
-## Changes in the current downloads
+## Western Allied ground morale in v0.9.69.4
 
-The Axis receives **55 administrative points (AP) per turn**. The Soviets and Western Allies share **45 AP per turn**. Each side gains 20 more AP per turn than in the previous release. The Axis starts with 50 AP and the Allies with 32. Start a new campaign with either counter set to use the new rates.
+Western Allied ground units start with at least the morale recovery target of their counterparts in the runtime patch at standard difficulty in July 1943. Examples include 70 for US infantry, 80 for British infantry, 85 for Canadian infantry, 75 for US airborne units and 85 for British airborne units. Units already above their target keep their higher morale. Ground element experience is preserved.
+
+The standard and Allied Symbols scenarios each raise morale for 671 records, including ground headquarters, engineers, railway units and scheduled reinforcements. This is a one-time adjustment for new campaigns. Subsequent morale changes follow the scenario-only rules, so morale can fall below these values after replacements. Existing saves retain their own morale values.
+
+## Administrative points
+
+The Axis receives 55 AP per turn. The Soviets and Western Allies share 45 AP per turn. The Axis starts with 50 AP and the Allies with 32.
 
 ## Shipping and earlier fixes
 
@@ -23,7 +29,7 @@ Both downloads include the earlier Eastern Front corrections to German and Sovie
 
 ## Install the scenario-only edition
 
-1. Download **WITW-WITE-v0.9.69.3.zip** under **Assets** on the scenario-only release page and extract it.
+1. Download **WITW-WITE-v0.9.69.4.zip** under **Assets** on the scenario-only release page and extract it.
 2. Copy the `.scn` file **and its matching `.txt`** from `Dat/Scen/` in the ZIP to `Dat/Scen/` in your WiTE2 installation. The game displays the English text when you select the scenario.
 3. Start WiTE2, open **Pick Scenario** and select **WITW+WITE v0.9.69**. The shorter version number is the name used in the game.
 

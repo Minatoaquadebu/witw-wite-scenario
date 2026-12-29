@@ -1,3 +1,5 @@
+v0.9.69.4: One-time Western Allied ground morale adjustment for new campaigns. Higher morale and existing experience are preserved. Future recovery follows the scenario-only rules.
+
 Administrative points per turn: Axis 55, Allies 45 (shared by Soviet and Western Allied forces). Starting AP: Axis 50, Allies 32. New campaigns only.
 
 v0.9.69 COASTAL FIX: Husky landing beaches and equivalent Western coasts now use the correct coastal sea area. Existing naval transport grouping and both sides' ship stocks are preserved. Western amphibious HQ ship ceilings prevent active vessels being returned as excess equipment. Actual vessels are not increased; HQ TOE display changes. Native Ladoga minimum fleet additions are retained. New campaigns only.
